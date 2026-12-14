@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pensiun di Mana? Dana pensiun di 514 kab/kota Indonesia</title>
+  <meta name="description" content="Hitung biaya hidup, angka FIRE, dan umur pensiun lo di 514 kabupaten/kota Indonesia pakai data pengeluaran BPS 2025." />
+  <meta name="theme-color" content="#f1f5f9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 22V10h8a4 4 0 0 1 0 8h-8' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <h1>Pensiun di Mana?</h1>
+      <p class="sub">Biaya hidup dan angka FIRE di <span id="city-count">514</span> kabupaten/kota, dari data pengeluaran BPS 2025.</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <div class="col-left">
+      <section class="panel" id="answer" aria-labelledby="answer-title" aria-live="polite"></section>
+
+      <section class="panel" aria-labelledby="assume-title">
+        <h2 id="assume-title" class="h2">Asumsi</h2>
+        <div class="fields fields-4">
+          <label class="field">
+            <span class="label">Jumlah orang</span>
+            <select id="persons">
+              <option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option>
+              <option value="4">4 orang</option><option value="5">5 orang</option><option value="6">6 orang</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="label">Safe withdrawal rate</span>
+            <span class="input-suffix"><input id="swr" type="text" inputmode="decimal" value="4" aria-describedby="swr-msg" /><span>%/thn</span></span>
+          </label>
+          <label class="field">
+            <span class="label">Inflasi</span>
+            <span class="input-suffix"><input id="inflation" type="text" inputmode="decimal" value="3,01" aria-describedby="infl-src" /><span>%/thn</span></span>
+          </label>
+          <fieldset class="field field-wide">
+            <legend class="label">Gaya hidup</legend>
+            <div class="seg" id="lifestyle" role="radiogroup"></div>
+          </fieldset>
+        </div>
+        <p class="field-msg" id="swr-msg" hidden></p>
+        <p class="note" id="infl-src"></p>
+      </section>
+
+      <section class="panel" id="calc" aria-labelledby="calc-title">
+        <h2 id="calc-title" class="h2">Kapan gw bisa pensiun?</h2>
+        <div class="fields fields-4">
+          <label class="field"><span class="label">Umur sekarang</span>
+            <span class="input-suffix"><input id="age" type="text" inputmode="numeric" value="31" /><span>thn</span></span></label>
+          <label class="field"><span class="label">Return per tahun</span>
+            <span class="input-suffix"><input id="ret" type="text" inputmode="decimal" value="8" /><span>%</span></span></label>
+          <label class="field"><span class="label">Tabungan + investasi sekarang</span>
+            <span class="input-prefix"><span>Rp</span><input id="savings" type="text" inputmode="numeric" value="100.000.000" /></span></label>
+          <label class="field"><span class="label">Investasi per bulan</span>
+            <span class="input-prefix"><span>Rp</span><input id="monthly" type="text" inputmode="numeric" value="5.000.000" /></span></label>
+        </div>
+        <div id="calc-result" class="calc-result" aria-live="polite"></div>
+      </section>
+
+      <section class="panel" id="compare" aria-labelledby="compare-title"></section>
+    </div>
+
+    <section class="panel col-right" aria-labelledby="list-title">
+      <div class="list-head">
+        <h2 id="list-title" class="h2">Semua kab/kota</h2>
+        <p class="count" id="count"></p>
+      </div>
+      <div class="filters">
+        <label class="field field-search"><span class="label">Cari</span>
+          <input id="q" type="search" placeholder="Nama kota, kabupaten, atau provinsi" autocomplete="off" /></label>
+        <label class="field"><span class="label">Urutkan</span>
+          <select id="sort"><option value="asc">Termurah dulu</option><option value="desc">Termahal dulu</option><option value="name">Nama A-Z</option></select></label>
+        <label class="field"><span class="label">Jenis</span>
+          <select id="kind"><option value="all">Kota + kabupaten</option><option value="kota">Kota saja</option><option value="kab">Kabupaten saja</option></select></label>
+        <label class="field"><span class="label">Provinsi</span>
+          <select id="prov"><option value="">Semua provinsi</option></select></label>
+      </div>
+      <div class="table-wrap">
+        <table class="cities">
+          <colgroup><col class="c-cmp" /><col class="c-name" /><col class="c-num" /><col class="c-num c-fire" /></colgroup>
+          <thead><tr>
+            <th scope="col"><span class="sr">Bandingkan</span></th>
+            <th scope="col">Kab/kota</th>
+            <th scope="col" class="num">Biaya/bulan</th>
+            <th scope="col" class="num c-fire">Angka FIRE</th>
+          </tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div id="list-empty" class="empty" hidden></div>
+      <button type="button" id="more" class="btn" hidden>Tampilkan 50 lagi</button>
+    </section>
+  </main>
+
+  <footer class="wrap foot" id="sources"></footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

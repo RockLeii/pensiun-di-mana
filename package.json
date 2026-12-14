@@ -1,0 +1,16 @@
+{
+  "name": "pensiun-di-mana",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "node scripts/test-calc.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

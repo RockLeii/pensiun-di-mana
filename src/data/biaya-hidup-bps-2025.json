@@ -1,0 +1,6685 @@
+{
+ "title": "Rata-rata Pengeluaran per Kapita Sebulan Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Kabupaten/Kota (rupiah)",
+ "publisher": "Badan Pusat Statistik (BPS), Survei Sosial Ekonomi Nasional (Susenas) Maret",
+ "dataYear": 2025,
+ "unit": "rupiah per kapita per bulan",
+ "retrieved": "2026-12-14",
+ "notes": [
+  "Nilai adalah rata-rata pengeluaran konsumsi per orang per bulan (makanan + bukan makanan), perkotaan dan perdesaan digabung.",
+  "Data SBH 2022 per rumah tangga tidak dipakai karena BPS hanya menerbitkan tabel lengkapnya sebagai nilai total kab/kota, bukan rata-rata per rumah tangga.",
+  "Mencakup 514 kabupaten/kota di 38 provinsi. Tidak ada kab/kota yang datanya kosong di tabel ini."
+ ],
+ "sources": [
+  {
+   "province": "Aceh",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxMTAw/a.html?year=2025"
+  },
+  {
+   "province": "Sumatera Utara",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxMjAw/a.html?year=2025"
+  },
+  {
+   "province": "Sumatera Barat",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxMzAw/a.html?year=2025"
+  },
+  {
+   "province": "Riau",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxNDAw/a.html?year=2025"
+  },
+  {
+   "province": "Jambi",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxNTAw/a.html?year=2025"
+  },
+  {
+   "province": "Sumatera Selatan",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxNjAw/a.html?year=2025"
+  },
+  {
+   "province": "Bengkulu",
+   "url": "https://bengkulu.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw==/a.html?year=2025"
+  },
+  {
+   "province": "Lampung",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxODAw/a.html?year=2025"
+  },
+  {
+   "province": "Kepulauan Bangka Belitung",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMxOTAw/a.html?year=2025"
+  },
+  {
+   "province": "Kepulauan Riau",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMyMTAw/a.html?year=2025"
+  },
+  {
+   "province": "DKI Jakarta",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMzMTAw/a.html?year=2025"
+  },
+  {
+   "province": "Jawa Barat",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMzMjAw/a.html?year=2025"
+  },
+  {
+   "province": "Jawa Tengah",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMzMzAw/a.html?year=2025"
+  },
+  {
+   "province": "DI Yogyakarta",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMzNDAw/a.html?year=2025"
+  },
+  {
+   "province": "Jawa Timur",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMzNTAw/a.html?year=2025"
+  },
+  {
+   "province": "Banten",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyMzNjAw/a.html?year=2025"
+  },
+  {
+   "province": "Bali",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM1MTAw/a.html?year=2025"
+  },
+  {
+   "province": "Nusa Tenggara Barat",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM1MjAw/a.html?year=2025"
+  },
+  {
+   "province": "Nusa Tenggara Timur",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM1MzAw/a.html?year=2025"
+  },
+  {
+   "province": "Kalimantan Barat",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM2MTAw/a.html?year=2025"
+  },
+  {
+   "province": "Kalimantan Tengah",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM2MjAw/a.html?year=2025"
+  },
+  {
+   "province": "Kalimantan Selatan",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM2MzAw/a.html?year=2025"
+  },
+  {
+   "province": "Kalimantan Timur",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM2NDAw/a.html?year=2025"
+  },
+  {
+   "province": "Kalimantan Utara",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM2NTAw/a.html?year=2025"
+  },
+  {
+   "province": "Sulawesi Utara",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM3MTAw/a.html?year=2025"
+  },
+  {
+   "province": "Sulawesi Tengah",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM3MjAw/a.html?year=2025"
+  },
+  {
+   "province": "Sulawesi Selatan",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM3MzAw/a.html?year=2025"
+  },
+  {
+   "province": "Sulawesi Tenggara",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM3NDAw/a.html?year=2025"
+  },
+  {
+   "province": "Gorontalo",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM3NTAw/a.html?year=2025"
+  },
+  {
+   "province": "Sulawesi Barat",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM3NjAw/a.html?year=2025"
+  },
+  {
+   "province": "Maluku",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM4MTAw/a.html?year=2025"
+  },
+  {
+   "province": "Maluku Utara",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM4MjAw/a.html?year=2025"
+  },
+  {
+   "province": "Papua Barat",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM5MTAw/a.html?year=2025"
+  },
+  {
+   "province": "Papua Barat Daya",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM5MjAw/a.html?year=2025"
+  },
+  {
+   "province": "Papua",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM5NDAw/a.html?year=2025"
+  },
+  {
+   "province": "Papua Selatan",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM5NTAw/a.html?year=2025"
+  },
+  {
+   "province": "Papua Tengah",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM5NjAw/a.html?year=2025"
+  },
+  {
+   "province": "Papua Pegunungan",
+   "url": "https://www.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMyM5NzAw/a.html?year=2025"
+  }
+ ],
+ "inflation": {
+  "value": 3.01,
+  "label": "Inflasi y-on-y November 2026 (IHK 2022=100)",
+  "url": "https://www.bps.go.id/id/pressrelease/2026/12/01/170382/inflasi-year-on-year--y-on-y--pada-november-2026-sebesar-3-01-persen-.html"
+ },
+ "provinces": [
+  {
+   "code": "11",
+   "name": "Aceh",
+   "perCapita": {
+    "food": 741980,
+    "nonFood": 557776,
+    "total": 1299756
+   }
+  },
+  {
+   "code": "12",
+   "name": "Sumatera Utara",
+   "perCapita": {
+    "food": 765842,
+    "nonFood": 632045,
+    "total": 1397887
+   }
+  },
+  {
+   "code": "13",
+   "name": "Sumatera Barat",
+   "perCapita": {
+    "food": 821552,
+    "nonFood": 720558,
+    "total": 1542109
+   }
+  },
+  {
+   "code": "14",
+   "name": "Riau",
+   "perCapita": {
+    "food": 844678,
+    "nonFood": 765749,
+    "total": 1610427
+   }
+  },
+  {
+   "code": "15",
+   "name": "Jambi",
+   "perCapita": {
+    "food": 775092,
+    "nonFood": 702013,
+    "total": 1477104
+   }
+  },
+  {
+   "code": "16",
+   "name": "Sumatera Selatan",
+   "perCapita": {
+    "food": 691256,
+    "nonFood": 592283,
+    "total": 1283538
+   }
+  },
+  {
+   "code": "17",
+   "name": "Bengkulu",
+   "perCapita": {
+    "food": 740786,
+    "nonFood": 757958,
+    "total": 1498744
+   }
+  },
+  {
+   "code": "18",
+   "name": "Lampung",
+   "perCapita": {
+    "food": 663740,
+    "nonFood": 575873,
+    "total": 1239613
+   }
+  },
+  {
+   "code": "19",
+   "name": "Kepulauan Bangka Belitung",
+   "perCapita": {
+    "food": 915697,
+    "nonFood": 849854,
+    "total": 1765551
+   }
+  },
+  {
+   "code": "21",
+   "name": "Kepulauan Riau",
+   "perCapita": {
+    "food": 1063897,
+    "nonFood": 1404422,
+    "total": 2468319
+   }
+  },
+  {
+   "code": "31",
+   "name": "DKI Jakarta",
+   "perCapita": {
+    "food": 1153404,
+    "nonFood": 1809008,
+    "total": 2962412
+   }
+  },
+  {
+   "code": "32",
+   "name": "Jawa Barat",
+   "perCapita": {
+    "food": 832486,
+    "nonFood": 891881,
+    "total": 1724367
+   }
+  },
+  {
+   "code": "33",
+   "name": "Jawa Tengah",
+   "perCapita": {
+    "food": 667536,
+    "nonFood": 669491,
+    "total": 1337028
+   }
+  },
+  {
+   "code": "34",
+   "name": "DI Yogyakarta",
+   "perCapita": {
+    "food": 766284,
+    "nonFood": 1076928,
+    "total": 1843212
+   }
+  },
+  {
+   "code": "35",
+   "name": "Jawa Timur",
+   "perCapita": {
+    "food": 715989,
+    "nonFood": 703152,
+    "total": 1419140
+   }
+  },
+  {
+   "code": "36",
+   "name": "Banten",
+   "perCapita": {
+    "food": 870648,
+    "nonFood": 879898,
+    "total": 1750546
+   }
+  },
+  {
+   "code": "51",
+   "name": "Bali",
+   "perCapita": {
+    "food": 827210,
+    "nonFood": 1137408,
+    "total": 1964618
+   }
+  },
+  {
+   "code": "52",
+   "name": "Nusa Tenggara Barat",
+   "perCapita": {
+    "food": 762911,
+    "nonFood": 639207,
+    "total": 1402118
+   }
+  },
+  {
+   "code": "53",
+   "name": "Nusa Tenggara Timur",
+   "perCapita": {
+    "food": 559895,
+    "nonFood": 468980,
+    "total": 1028875
+   }
+  },
+  {
+   "code": "61",
+   "name": "Kalimantan Barat",
+   "perCapita": {
+    "food": 779641,
+    "nonFood": 690293,
+    "total": 1469934
+   }
+  },
+  {
+   "code": "62",
+   "name": "Kalimantan Tengah",
+   "perCapita": {
+    "food": 849309,
+    "nonFood": 746856,
+    "total": 1596165
+   }
+  },
+  {
+   "code": "63",
+   "name": "Kalimantan Selatan",
+   "perCapita": {
+    "food": 827593,
+    "nonFood": 775909,
+    "total": 1603501
+   }
+  },
+  {
+   "code": "64",
+   "name": "Kalimantan Timur",
+   "perCapita": {
+    "food": 956141,
+    "nonFood": 1161212,
+    "total": 2117354
+   }
+  },
+  {
+   "code": "65",
+   "name": "Kalimantan Utara",
+   "perCapita": {
+    "food": 838916,
+    "nonFood": 887535,
+    "total": 1726451
+   }
+  },
+  {
+   "code": "71",
+   "name": "Sulawesi Utara",
+   "perCapita": {
+    "food": 718423,
+    "nonFood": 692081,
+    "total": 1410504
+   }
+  },
+  {
+   "code": "72",
+   "name": "Sulawesi Tengah",
+   "perCapita": {
+    "food": 648896,
+    "nonFood": 607498,
+    "total": 1256394
+   }
+  },
+  {
+   "code": "73",
+   "name": "Sulawesi Selatan",
+   "perCapita": {
+    "food": 664456,
+    "nonFood": 694365,
+    "total": 1358821
+   }
+  },
+  {
+   "code": "74",
+   "name": "Sulawesi Tenggara",
+   "perCapita": {
+    "food": 650919,
+    "nonFood": 674166,
+    "total": 1325085
+   }
+  },
+  {
+   "code": "75",
+   "name": "Gorontalo",
+   "perCapita": {
+    "food": 650308,
+    "nonFood": 665429,
+    "total": 1315738
+   }
+  },
+  {
+   "code": "76",
+   "name": "Sulawesi Barat",
+   "perCapita": {
+    "food": 575436,
+    "nonFood": 493877,
+    "total": 1069314
+   }
+  },
+  {
+   "code": "81",
+   "name": "Maluku",
+   "perCapita": {
+    "food": 679006,
+    "nonFood": 719492,
+    "total": 1398498
+   }
+  },
+  {
+   "code": "82",
+   "name": "Maluku Utara",
+   "perCapita": {
+    "food": 749636,
+    "nonFood": 742896,
+    "total": 1492532
+   }
+  },
+  {
+   "code": "91",
+   "name": "Papua Barat",
+   "perCapita": {
+    "food": 878045,
+    "nonFood": 827294,
+    "total": 1705338
+   }
+  },
+  {
+   "code": "92",
+   "name": "Papua Barat Daya",
+   "perCapita": {
+    "food": 857182,
+    "nonFood": 959693,
+    "total": 1816875
+   }
+  },
+  {
+   "code": "94",
+   "name": "Papua",
+   "perCapita": {
+    "food": 830864,
+    "nonFood": 979903,
+    "total": 1810767
+   }
+  },
+  {
+   "code": "95",
+   "name": "Papua Selatan",
+   "perCapita": {
+    "food": 805371,
+    "nonFood": 712048,
+    "total": 1517419
+   }
+  },
+  {
+   "code": "96",
+   "name": "Papua Tengah",
+   "perCapita": {
+    "food": 874847,
+    "nonFood": 584240,
+    "total": 1459088
+   }
+  },
+  {
+   "code": "97",
+   "name": "Papua Pegunungan",
+   "perCapita": {
+    "food": 1256747,
+    "nonFood": 685250,
+    "total": 1941997
+   }
+  }
+ ],
+ "cities": [
+  {
+   "id": "1101",
+   "name": "Simeulue",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 643548,
+    "nonFood": 422415,
+    "total": 1065963
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1102",
+   "name": "Aceh Singkil",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 670557,
+    "nonFood": 486318,
+    "total": 1156875
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1103",
+   "name": "Aceh Selatan",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 713761,
+    "nonFood": 380934,
+    "total": 1094695
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1104",
+   "name": "Aceh Tenggara",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 602708,
+    "nonFood": 367811,
+    "total": 970519
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1105",
+   "name": "Aceh Timur",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 682063,
+    "nonFood": 442103,
+    "total": 1124166
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1106",
+   "name": "Aceh Tengah",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 824773,
+    "nonFood": 613296,
+    "total": 1438069
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1107",
+   "name": "Aceh Barat",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 771684,
+    "nonFood": 641060,
+    "total": 1412744
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1108",
+   "name": "Aceh Besar",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 774439,
+    "nonFood": 643511,
+    "total": 1417950
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1109",
+   "name": "Pidie",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 731653,
+    "nonFood": 466497,
+    "total": 1198150
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1110",
+   "name": "Bireuen",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 692472,
+    "nonFood": 499113,
+    "total": 1191585
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1111",
+   "name": "Aceh Utara",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 698278,
+    "nonFood": 410964,
+    "total": 1109242
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1112",
+   "name": "Aceh Barat Daya",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 694781,
+    "nonFood": 444906,
+    "total": 1139687
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1113",
+   "name": "Gayo Lues",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 854058,
+    "nonFood": 518756,
+    "total": 1372814
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1114",
+   "name": "Aceh Tamiang",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 630545,
+    "nonFood": 485254,
+    "total": 1115799
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1115",
+   "name": "Nagan Raya",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 912459,
+    "nonFood": 564100,
+    "total": 1476559
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1116",
+   "name": "Aceh Jaya",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 774400,
+    "nonFood": 526021,
+    "total": 1300421
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1117",
+   "name": "Bener Meriah",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 913350,
+    "nonFood": 629928,
+    "total": 1543278
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1118",
+   "name": "Pidie Jaya",
+   "kind": "kab",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 698178,
+    "nonFood": 386261,
+    "total": 1084439
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1171",
+   "name": "Kota Banda Aceh",
+   "kind": "kota",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 1001120,
+    "nonFood": 1365735,
+    "total": 2366856
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1172",
+   "name": "Kota Sabang",
+   "kind": "kota",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 916795,
+    "nonFood": 820703,
+    "total": 1737499
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1173",
+   "name": "Kota Langsa",
+   "kind": "kota",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 686061,
+    "nonFood": 674038,
+    "total": 1360099
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1174",
+   "name": "Kota Lhokseumawe",
+   "kind": "kota",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 825069,
+    "nonFood": 879052,
+    "total": 1704121
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1175",
+   "name": "Kota Subulussalam",
+   "kind": "kota",
+   "provinceCode": "11",
+   "perCapita": {
+    "food": 670738,
+    "nonFood": 466518,
+    "total": 1137256
+   },
+   "province": "Aceh"
+  },
+  {
+   "id": "1201",
+   "name": "Nias",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 486537,
+    "nonFood": 318161,
+    "total": 804697
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1202",
+   "name": "Mandailing Natal",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 725488,
+    "nonFood": 424662,
+    "total": 1150149
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1203",
+   "name": "Tapanuli Selatan",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 667176,
+    "nonFood": 373209,
+    "total": 1040384
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1204",
+   "name": "Tapanuli Tengah",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 672286,
+    "nonFood": 435296,
+    "total": 1107582
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1205",
+   "name": "Tapanuli Utara",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 787236,
+    "nonFood": 447098,
+    "total": 1234333
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1206",
+   "name": "Toba Samosir",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 901580,
+    "nonFood": 645258,
+    "total": 1546837
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1207",
+   "name": "Labuhan Batu",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 718598,
+    "nonFood": 514601,
+    "total": 1233198
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1208",
+   "name": "Asahan",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 750171,
+    "nonFood": 573536,
+    "total": 1323707
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1209",
+   "name": "Simalungun",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 755510,
+    "nonFood": 509721,
+    "total": 1265231
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1210",
+   "name": "Dairi",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 806325,
+    "nonFood": 621497,
+    "total": 1427822
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1211",
+   "name": "Karo",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 1091380,
+    "nonFood": 686393,
+    "total": 1777773
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1212",
+   "name": "Deli Serdang",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 751253,
+    "nonFood": 647279,
+    "total": 1398532
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1213",
+   "name": "Langkat",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 659652,
+    "nonFood": 486006,
+    "total": 1145658
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1214",
+   "name": "Nias Selatan",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 532975,
+    "nonFood": 347255,
+    "total": 880230
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1215",
+   "name": "Humbang Hasundutan",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 739897,
+    "nonFood": 449664,
+    "total": 1189561
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1216",
+   "name": "Pakpak Bharat",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 714361,
+    "nonFood": 528011,
+    "total": 1242372
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1217",
+   "name": "Samosir",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 987724,
+    "nonFood": 672688,
+    "total": 1660411
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1218",
+   "name": "Serdang Bedagai",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 669020,
+    "nonFood": 480622,
+    "total": 1149642
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1219",
+   "name": "Batu Bara",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 712458,
+    "nonFood": 612111,
+    "total": 1324569
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1220",
+   "name": "Padang Lawas Utara",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 737433,
+    "nonFood": 480406,
+    "total": 1217839
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1221",
+   "name": "Padang Lawas",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 765390,
+    "nonFood": 439437,
+    "total": 1204828
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1222",
+   "name": "Labuhan Batu Selatan",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 808793,
+    "nonFood": 572104,
+    "total": 1380896
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1223",
+   "name": "Labuhan Batu Utara",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 782309,
+    "nonFood": 518498,
+    "total": 1300807
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1224",
+   "name": "Nias Utara",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 493574,
+    "nonFood": 347372,
+    "total": 840946
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1225",
+   "name": "Nias Barat",
+   "kind": "kab",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 444723,
+    "nonFood": 307140,
+    "total": 751863
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1271",
+   "name": "Kota Sibolga",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 827081,
+    "nonFood": 679204,
+    "total": 1506285
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1272",
+   "name": "Kota Tanjung Balai",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 842075,
+    "nonFood": 543541,
+    "total": 1385616
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1273",
+   "name": "Kota Pematang Siantar",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 817857,
+    "nonFood": 797652,
+    "total": 1615508
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1274",
+   "name": "Kota Tebing Tinggi",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 903364,
+    "nonFood": 766683,
+    "total": 1670047
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1275",
+   "name": "Kota Medan",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 879379,
+    "nonFood": 1069796,
+    "total": 1949176
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1276",
+   "name": "Kota Binjai",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 806825,
+    "nonFood": 797772,
+    "total": 1604597
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1277",
+   "name": "Kota Padangsidimpuan",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 793106,
+    "nonFood": 693134,
+    "total": 1486240
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1278",
+   "name": "Kota Gunungsitoli",
+   "kind": "kota",
+   "provinceCode": "12",
+   "perCapita": {
+    "food": 630211,
+    "nonFood": 591647,
+    "total": 1221858
+   },
+   "province": "Sumatera Utara"
+  },
+  {
+   "id": "1301",
+   "name": "Kepulauan Mentawai",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 702075,
+    "nonFood": 440989,
+    "total": 1143064
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1302",
+   "name": "Pesisir Selatan",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 748174,
+    "nonFood": 522126,
+    "total": 1270299
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1303",
+   "name": "Solok",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 819673,
+    "nonFood": 529863,
+    "total": 1349536
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1304",
+   "name": "Sijunjung",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 837976,
+    "nonFood": 646760,
+    "total": 1484736
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1305",
+   "name": "Tanah Datar",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 783087,
+    "nonFood": 607396,
+    "total": 1390483
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1306",
+   "name": "Padang Pariaman",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 752831,
+    "nonFood": 626934,
+    "total": 1379765
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1307",
+   "name": "Agam",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 726782,
+    "nonFood": 589112,
+    "total": 1315893
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1308",
+   "name": "Lima Puluh Kota",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 837861,
+    "nonFood": 582377,
+    "total": 1420238
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1309",
+   "name": "Pasaman",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 687492,
+    "nonFood": 449326,
+    "total": 1136818
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1310",
+   "name": "Solok Selatan",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 842158,
+    "nonFood": 662451,
+    "total": 1504609
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1311",
+   "name": "Dharmasraya",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 898573,
+    "nonFood": 869431,
+    "total": 1768004
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1312",
+   "name": "Pasaman Barat",
+   "kind": "kab",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 819558,
+    "nonFood": 595158,
+    "total": 1414716
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1371",
+   "name": "Kota Padang",
+   "kind": "kota",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 927402,
+    "nonFood": 1158555,
+    "total": 2085958
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1372",
+   "name": "Kota Solok",
+   "kind": "kota",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 924460,
+    "nonFood": 977664,
+    "total": 1902124
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1373",
+   "name": "Kota Sawah Lunto",
+   "kind": "kota",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 795483,
+    "nonFood": 712789,
+    "total": 1508272
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1374",
+   "name": "Kota Padang Panjang",
+   "kind": "kota",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 765199,
+    "nonFood": 874917,
+    "total": 1640117
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1375",
+   "name": "Kota Bukittinggi",
+   "kind": "kota",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 923851,
+    "nonFood": 879856,
+    "total": 1803706
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1376",
+   "name": "Kota Payakumbuh",
+   "kind": "kota",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 886182,
+    "nonFood": 823983,
+    "total": 1710165
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1377",
+   "name": "Kota Pariaman",
+   "kind": "kota",
+   "provinceCode": "13",
+   "perCapita": {
+    "food": 896165,
+    "nonFood": 868201,
+    "total": 1764367
+   },
+   "province": "Sumatera Barat"
+  },
+  {
+   "id": "1401",
+   "name": "Kuantan Singingi",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 846378,
+    "nonFood": 714926,
+    "total": 1561303
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1402",
+   "name": "Indragiri Hulu",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 721724,
+    "nonFood": 632435,
+    "total": 1354159
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1403",
+   "name": "Indragiri Hilir",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 766926,
+    "nonFood": 508272,
+    "total": 1275198
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1404",
+   "name": "Pelalawan",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 989444,
+    "nonFood": 840683,
+    "total": 1830127
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1405",
+   "name": "Siak",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 831172,
+    "nonFood": 836497,
+    "total": 1667669
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1406",
+   "name": "Kampar",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 795858,
+    "nonFood": 613648,
+    "total": 1409506
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1407",
+   "name": "Rokan Hulu",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 864602,
+    "nonFood": 655385,
+    "total": 1519987
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1408",
+   "name": "Bengkalis",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 883838,
+    "nonFood": 674468,
+    "total": 1558306
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1409",
+   "name": "Rokan Hilir",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 727032,
+    "nonFood": 582827,
+    "total": 1309859
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1410",
+   "name": "Kepulauan Meranti",
+   "kind": "kab",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 775829,
+    "nonFood": 595888,
+    "total": 1371717
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1471",
+   "name": "Kota Pekanbaru",
+   "kind": "kota",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 958997,
+    "nonFood": 1254660,
+    "total": 2213657
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1473",
+   "name": "Kota Dumai",
+   "kind": "kota",
+   "provinceCode": "14",
+   "perCapita": {
+    "food": 855468,
+    "nonFood": 888317,
+    "total": 1743785
+   },
+   "province": "Riau"
+  },
+  {
+   "id": "1501",
+   "name": "Kerinci",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 754213,
+    "nonFood": 641458,
+    "total": 1395671
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1502",
+   "name": "Merangin",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 733872,
+    "nonFood": 601763,
+    "total": 1335635
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1503",
+   "name": "Sarolangun",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 717264,
+    "nonFood": 612098,
+    "total": 1329361
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1504",
+   "name": "Batang Hari",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 726867,
+    "nonFood": 650643,
+    "total": 1377510
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1505",
+   "name": "Muaro Jambi",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 815269,
+    "nonFood": 659911,
+    "total": 1475180
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1506",
+   "name": "Tanjung Jabung Timur",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 751824,
+    "nonFood": 538673,
+    "total": 1290497
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1507",
+   "name": "Tanjung Jabung Barat",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 722972,
+    "nonFood": 574543,
+    "total": 1297515
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1508",
+   "name": "Tebo",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 686631,
+    "nonFood": 514377,
+    "total": 1201008
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1509",
+   "name": "Bungo",
+   "kind": "kab",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 802836,
+    "nonFood": 730303,
+    "total": 1533139
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1571",
+   "name": "Kota Jambi",
+   "kind": "kota",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 894473,
+    "nonFood": 1100614,
+    "total": 1995087
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1572",
+   "name": "Kota Sungai Penuh",
+   "kind": "kota",
+   "provinceCode": "15",
+   "perCapita": {
+    "food": 838331,
+    "nonFood": 839138,
+    "total": 1677468
+   },
+   "province": "Jambi"
+  },
+  {
+   "id": "1601",
+   "name": "Ogan Komering Ulu",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 604637,
+    "nonFood": 525784,
+    "total": 1130421
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1602",
+   "name": "Ogan Komering Ilir",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 661783,
+    "nonFood": 426493,
+    "total": 1088277
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1603",
+   "name": "Muara Enim",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 631314,
+    "nonFood": 504785,
+    "total": 1136099
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1604",
+   "name": "Lahat",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 758056,
+    "nonFood": 551073,
+    "total": 1309129
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1605",
+   "name": "Musi Rawas",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 608944,
+    "nonFood": 357710,
+    "total": 966654
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1606",
+   "name": "Musi Banyuasin",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 772391,
+    "nonFood": 532934,
+    "total": 1305325
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1607",
+   "name": "Banyu Asin",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 697950,
+    "nonFood": 472299,
+    "total": 1170249
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1608",
+   "name": "Ogan Komering Ulu Selatan",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 661294,
+    "nonFood": 390278,
+    "total": 1051572
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1609",
+   "name": "Ogan Komering Ulu Timur",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 634396,
+    "nonFood": 491040,
+    "total": 1125436
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1610",
+   "name": "Ogan Ilir",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 692761,
+    "nonFood": 363824,
+    "total": 1056585
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1611",
+   "name": "Empat Lawang",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 603904,
+    "nonFood": 380551,
+    "total": 984455
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1612",
+   "name": "Penukal Abab Lematang Ilir",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 536118,
+    "nonFood": 383980,
+    "total": 920098
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1613",
+   "name": "Musi Rawas Utara",
+   "kind": "kab",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 656297,
+    "nonFood": 377251,
+    "total": 1033548
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1671",
+   "name": "Kota Palembang",
+   "kind": "kota",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 794213,
+    "nonFood": 1085013,
+    "total": 1879226
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1672",
+   "name": "Kota Prabumulih",
+   "kind": "kota",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 598739,
+    "nonFood": 582206,
+    "total": 1180945
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1673",
+   "name": "Kota Pagar Alam",
+   "kind": "kota",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 683531,
+    "nonFood": 490498,
+    "total": 1174029
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1674",
+   "name": "Kota Lubuklinggau",
+   "kind": "kota",
+   "provinceCode": "16",
+   "perCapita": {
+    "food": 666914,
+    "nonFood": 722663,
+    "total": 1389577
+   },
+   "province": "Sumatera Selatan"
+  },
+  {
+   "id": "1701",
+   "name": "Bengkulu Selatan",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 659328,
+    "nonFood": 656195,
+    "total": 1315523
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1702",
+   "name": "Rejang Lebong",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 676537,
+    "nonFood": 590488,
+    "total": 1267025
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1703",
+   "name": "Bengkulu Utara",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 686914,
+    "nonFood": 533960,
+    "total": 1220874
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1704",
+   "name": "Kaur",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 709633,
+    "nonFood": 589272,
+    "total": 1298905
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1705",
+   "name": "Seluma",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 723224,
+    "nonFood": 563582,
+    "total": 1286806
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1706",
+   "name": "Mukomuko",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 779608,
+    "nonFood": 783793,
+    "total": 1563401
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1707",
+   "name": "Lebong",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 704923,
+    "nonFood": 535398,
+    "total": 1240321
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1708",
+   "name": "Kepahiang",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 738211,
+    "nonFood": 713264,
+    "total": 1451475
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1709",
+   "name": "Bengkulu Tengah",
+   "kind": "kab",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 685314,
+    "nonFood": 546842,
+    "total": 1232156
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1771",
+   "name": "Kota Bengkulu",
+   "kind": "kota",
+   "provinceCode": "17",
+   "perCapita": {
+    "food": 900754,
+    "nonFood": 1409685,
+    "total": 2310439
+   },
+   "province": "Bengkulu"
+  },
+  {
+   "id": "1801",
+   "name": "Lampung Barat",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 716609,
+    "nonFood": 655318,
+    "total": 1371927
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1802",
+   "name": "Tanggamus",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 586152,
+    "nonFood": 436208,
+    "total": 1022360
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1803",
+   "name": "Lampung Selatan",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 681365,
+    "nonFood": 508574,
+    "total": 1189939
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1804",
+   "name": "Lampung Timur",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 577327,
+    "nonFood": 474073,
+    "total": 1051400
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1805",
+   "name": "Lampung Tengah",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 643779,
+    "nonFood": 495717,
+    "total": 1139496
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1806",
+   "name": "Lampung Utara",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 596298,
+    "nonFood": 450929,
+    "total": 1047227
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1807",
+   "name": "Way Kanan",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 682642,
+    "nonFood": 525159,
+    "total": 1207802
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1808",
+   "name": "Tulangbawang",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 650609,
+    "nonFood": 517093,
+    "total": 1167702
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1809",
+   "name": "Pesawaran",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 663639,
+    "nonFood": 516414,
+    "total": 1180053
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1810",
+   "name": "Pringsewu",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 592669,
+    "nonFood": 559510,
+    "total": 1152179
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1811",
+   "name": "Mesuji",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 562933,
+    "nonFood": 494736,
+    "total": 1057670
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1812",
+   "name": "Tulang Bawang Barat",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 569899,
+    "nonFood": 489648,
+    "total": 1059547
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1813",
+   "name": "Pesisir Barat",
+   "kind": "kab",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 771489,
+    "nonFood": 492905,
+    "total": 1264394
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1871",
+   "name": "Kota Bandar Lampung",
+   "kind": "kota",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 848298,
+    "nonFood": 1011424,
+    "total": 1859722
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1872",
+   "name": "Kota Metro",
+   "kind": "kota",
+   "provinceCode": "18",
+   "perCapita": {
+    "food": 776808,
+    "nonFood": 957137,
+    "total": 1733945
+   },
+   "province": "Lampung"
+  },
+  {
+   "id": "1901",
+   "name": "Bangka",
+   "kind": "kab",
+   "provinceCode": "19",
+   "perCapita": {
+    "food": 877430,
+    "nonFood": 864909,
+    "total": 1742339
+   },
+   "province": "Kepulauan Bangka Belitung"
+  },
+  {
+   "id": "1902",
+   "name": "Belitung",
+   "kind": "kab",
+   "provinceCode": "19",
+   "perCapita": {
+    "food": 936057,
+    "nonFood": 871440,
+    "total": 1807497
+   },
+   "province": "Kepulauan Bangka Belitung"
+  },
+  {
+   "id": "1903",
+   "name": "Bangka Barat",
+   "kind": "kab",
+   "provinceCode": "19",
+   "perCapita": {
+    "food": 902192,
+    "nonFood": 768965,
+    "total": 1671156
+   },
+   "province": "Kepulauan Bangka Belitung"
+  },
+  {
+   "id": "1904",
+   "name": "Bangka Tengah",
+   "kind": "kab",
+   "provinceCode": "19",
+   "perCapita": {
+    "food": 891449,
+    "nonFood": 717338,
+    "total": 1608787
+   },
+   "province": "Kepulauan Bangka Belitung"
+  },
+  {
+   "id": "1905",
+   "name": "Bangka Selatan",
+   "kind": "kab",
+   "provinceCode": "19",
+   "perCapita": {
+    "food": 958682,
+    "nonFood": 675014,
+    "total": 1633695
+   },
+   "province": "Kepulauan Bangka Belitung"
+  },
+  {
+   "id": "1906",
+   "name": "Belitung Timur",
+   "kind": "kab",
+   "provinceCode": "19",
+   "perCapita": {
+    "food": 949352,
+    "nonFood": 1003369,
+    "total": 1952720
+   },
+   "province": "Kepulauan Bangka Belitung"
+  },
+  {
+   "id": "1971",
+   "name": "Kota Pangkal Pinang",
+   "kind": "kota",
+   "provinceCode": "19",
+   "perCapita": {
+    "food": 931246,
+    "nonFood": 1089121,
+    "total": 2020368
+   },
+   "province": "Kepulauan Bangka Belitung"
+  },
+  {
+   "id": "2101",
+   "name": "Karimun",
+   "kind": "kab",
+   "provinceCode": "21",
+   "perCapita": {
+    "food": 952424,
+    "nonFood": 947609,
+    "total": 1900033
+   },
+   "province": "Kepulauan Riau"
+  },
+  {
+   "id": "2102",
+   "name": "Bintan",
+   "kind": "kab",
+   "provinceCode": "21",
+   "perCapita": {
+    "food": 884563,
+    "nonFood": 872624,
+    "total": 1757186
+   },
+   "province": "Kepulauan Riau"
+  },
+  {
+   "id": "2103",
+   "name": "Natuna",
+   "kind": "kab",
+   "provinceCode": "21",
+   "perCapita": {
+    "food": 679419,
+    "nonFood": 711192,
+    "total": 1390611
+   },
+   "province": "Kepulauan Riau"
+  },
+  {
+   "id": "2104",
+   "name": "Lingga",
+   "kind": "kab",
+   "provinceCode": "21",
+   "perCapita": {
+    "food": 773641,
+    "nonFood": 650437,
+    "total": 1424077
+   },
+   "province": "Kepulauan Riau"
+  },
+  {
+   "id": "2105",
+   "name": "Kepulauan Anambas",
+   "kind": "kab",
+   "provinceCode": "21",
+   "perCapita": {
+    "food": 895720,
+    "nonFood": 945969,
+    "total": 1841688
+   },
+   "province": "Kepulauan Riau"
+  },
+  {
+   "id": "2171",
+   "name": "Kota Batam",
+   "kind": "kota",
+   "provinceCode": "21",
+   "perCapita": {
+    "food": 1137664,
+    "nonFood": 1644765,
+    "total": 2782430
+   },
+   "province": "Kepulauan Riau"
+  },
+  {
+   "id": "2172",
+   "name": "Kota Tanjung Pinang",
+   "kind": "kota",
+   "provinceCode": "21",
+   "perCapita": {
+    "food": 1027340,
+    "nonFood": 1045715,
+    "total": 2073055
+   },
+   "province": "Kepulauan Riau"
+  },
+  {
+   "id": "3101",
+   "name": "Kepulauan Seribu",
+   "kind": "kab",
+   "provinceCode": "31",
+   "perCapita": {
+    "food": 876293,
+    "nonFood": 624311,
+    "total": 1500604
+   },
+   "province": "DKI Jakarta"
+  },
+  {
+   "id": "3171",
+   "name": "Kota Jakarta Selatan",
+   "kind": "kota",
+   "provinceCode": "31",
+   "perCapita": {
+    "food": 1320918,
+    "nonFood": 2315487,
+    "total": 3636405
+   },
+   "province": "DKI Jakarta"
+  },
+  {
+   "id": "3172",
+   "name": "Kota Jakarta Timur",
+   "kind": "kota",
+   "provinceCode": "31",
+   "perCapita": {
+    "food": 1022353,
+    "nonFood": 1470881,
+    "total": 2493233
+   },
+   "province": "DKI Jakarta"
+  },
+  {
+   "id": "3173",
+   "name": "Kota Jakarta Pusat",
+   "kind": "kota",
+   "provinceCode": "31",
+   "perCapita": {
+    "food": 1061599,
+    "nonFood": 1241221,
+    "total": 2302820
+   },
+   "province": "DKI Jakarta"
+  },
+  {
+   "id": "3174",
+   "name": "Kota Jakarta Barat",
+   "kind": "kota",
+   "provinceCode": "31",
+   "perCapita": {
+    "food": 1104752,
+    "nonFood": 1781896,
+    "total": 2886648
+   },
+   "province": "DKI Jakarta"
+  },
+  {
+   "id": "3175",
+   "name": "Kota Jakarta Utara",
+   "kind": "kota",
+   "provinceCode": "31",
+   "perCapita": {
+    "food": 1271281,
+    "nonFood": 2045891,
+    "total": 3317172
+   },
+   "province": "DKI Jakarta"
+  },
+  {
+   "id": "3201",
+   "name": "Bogor",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 778069,
+    "nonFood": 752827,
+    "total": 1530897
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3202",
+   "name": "Sukabumi",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 781314,
+    "nonFood": 621992,
+    "total": 1403306
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3203",
+   "name": "Cianjur",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 671713,
+    "nonFood": 477949,
+    "total": 1149662
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3204",
+   "name": "Bandung",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 798090,
+    "nonFood": 766727,
+    "total": 1564818
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3205",
+   "name": "Garut",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 666519,
+    "nonFood": 476505,
+    "total": 1143024
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3206",
+   "name": "Tasikmalaya",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 598624,
+    "nonFood": 495418,
+    "total": 1094042
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3207",
+   "name": "Ciamis",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 738112,
+    "nonFood": 608515,
+    "total": 1346627
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3208",
+   "name": "Kuningan",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 638646,
+    "nonFood": 500195,
+    "total": 1138841
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3209",
+   "name": "Cirebon",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 749687,
+    "nonFood": 611913,
+    "total": 1361600
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3210",
+   "name": "Majalengka",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 646216,
+    "nonFood": 639996,
+    "total": 1286211
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3211",
+   "name": "Sumedang",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 807257,
+    "nonFood": 709510,
+    "total": 1516767
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3212",
+   "name": "Indramayu",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 925434,
+    "nonFood": 633882,
+    "total": 1559316
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3213",
+   "name": "Subang",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 687375,
+    "nonFood": 552484,
+    "total": 1239859
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3214",
+   "name": "Purwakarta",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 789250,
+    "nonFood": 739316,
+    "total": 1528566
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3215",
+   "name": "Karawang",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 766237,
+    "nonFood": 716166,
+    "total": 1482403
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3216",
+   "name": "Bekasi",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 1017826,
+    "nonFood": 1140841,
+    "total": 2158668
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3217",
+   "name": "Bandung Barat",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 635675,
+    "nonFood": 569533,
+    "total": 1205208
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3218",
+   "name": "Pangandaran",
+   "kind": "kab",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 764611,
+    "nonFood": 615978,
+    "total": 1380589
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3271",
+   "name": "Kota Bogor",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 1062428,
+    "nonFood": 1343170,
+    "total": 2405598
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3272",
+   "name": "Kota Sukabumi",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 809384,
+    "nonFood": 776965,
+    "total": 1586349
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3273",
+   "name": "Kota Bandung",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 938625,
+    "nonFood": 1428600,
+    "total": 2367225
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3274",
+   "name": "Kota Cirebon",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 795918,
+    "nonFood": 846102,
+    "total": 1642020
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3275",
+   "name": "Kota Bekasi",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 1127870,
+    "nonFood": 1699347,
+    "total": 2827217
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3276",
+   "name": "Kota Depok",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 1193232,
+    "nonFood": 2181025,
+    "total": 3374256
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3277",
+   "name": "Kota Cimahi",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 913312,
+    "nonFood": 1140711,
+    "total": 2054023
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3278",
+   "name": "Kota Tasikmalaya",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 781297,
+    "nonFood": 705805,
+    "total": 1487102
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3279",
+   "name": "Kota Banjar",
+   "kind": "kota",
+   "provinceCode": "32",
+   "perCapita": {
+    "food": 765327,
+    "nonFood": 574791,
+    "total": 1340118
+   },
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "3301",
+   "name": "Cilacap",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 563691,
+    "nonFood": 529877,
+    "total": 1093567
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3302",
+   "name": "Banyumas",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 665476,
+    "nonFood": 658427,
+    "total": 1323903
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3303",
+   "name": "Purbalingga",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 629398,
+    "nonFood": 567224,
+    "total": 1196622
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3304",
+   "name": "Banjarnegara",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 536658,
+    "nonFood": 505046,
+    "total": 1041705
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3305",
+   "name": "Kebumen",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 598873,
+    "nonFood": 575547,
+    "total": 1174420
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3306",
+   "name": "Purworejo",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 602916,
+    "nonFood": 542242,
+    "total": 1145158
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3307",
+   "name": "Wonosobo",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 634064,
+    "nonFood": 584737,
+    "total": 1218801
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3308",
+   "name": "Magelang",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 549078,
+    "nonFood": 674209,
+    "total": 1223287
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3309",
+   "name": "Boyolali",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 614914,
+    "nonFood": 674254,
+    "total": 1289168
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3310",
+   "name": "Klaten",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 662421,
+    "nonFood": 692914,
+    "total": 1355335
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3311",
+   "name": "Sukoharjo",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 643085,
+    "nonFood": 819893,
+    "total": 1462978
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3312",
+   "name": "Wonogiri",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 608024,
+    "nonFood": 567208,
+    "total": 1175231
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3313",
+   "name": "Karanganyar",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 682435,
+    "nonFood": 730750,
+    "total": 1413185
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3314",
+   "name": "Sragen",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 717551,
+    "nonFood": 728030,
+    "total": 1445581
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3315",
+   "name": "Grobogan",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 716722,
+    "nonFood": 531059,
+    "total": 1247781
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3316",
+   "name": "Blora",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 604906,
+    "nonFood": 525140,
+    "total": 1130046
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3317",
+   "name": "Rembang",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 686567,
+    "nonFood": 602023,
+    "total": 1288589
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3318",
+   "name": "Pati",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 695384,
+    "nonFood": 664445,
+    "total": 1359829
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3319",
+   "name": "Kudus",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 709189,
+    "nonFood": 711078,
+    "total": 1420267
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3320",
+   "name": "Jepara",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 643258,
+    "nonFood": 546652,
+    "total": 1189910
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3321",
+   "name": "Demak",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 667829,
+    "nonFood": 538105,
+    "total": 1205934
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3322",
+   "name": "Semarang",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 715808,
+    "nonFood": 721691,
+    "total": 1437499
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3323",
+   "name": "Temanggung",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 524276,
+    "nonFood": 585799,
+    "total": 1110075
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3324",
+   "name": "Kendal",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 718767,
+    "nonFood": 657474,
+    "total": 1376242
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3325",
+   "name": "Batang",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 754003,
+    "nonFood": 653939,
+    "total": 1407941
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3326",
+   "name": "Pekalongan",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 682350,
+    "nonFood": 639210,
+    "total": 1321560
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3327",
+   "name": "Pemalang",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 702905,
+    "nonFood": 584648,
+    "total": 1287552
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3328",
+   "name": "Tegal",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 610060,
+    "nonFood": 539908,
+    "total": 1149968
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3329",
+   "name": "Brebes",
+   "kind": "kab",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 665112,
+    "nonFood": 549727,
+    "total": 1214839
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3371",
+   "name": "Kota Magelang",
+   "kind": "kota",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 667203,
+    "nonFood": 967041,
+    "total": 1634244
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3372",
+   "name": "Kota Surakarta",
+   "kind": "kota",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 782975,
+    "nonFood": 1147278,
+    "total": 1930254
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3373",
+   "name": "Kota Salatiga",
+   "kind": "kota",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 842582,
+    "nonFood": 1346724,
+    "total": 2189306
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3374",
+   "name": "Kota Semarang",
+   "kind": "kota",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 930276,
+    "nonFood": 1386703,
+    "total": 2316979
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3375",
+   "name": "Kota Pekalongan",
+   "kind": "kota",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 686284,
+    "nonFood": 649242,
+    "total": 1335526
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3376",
+   "name": "Kota Tegal",
+   "kind": "kota",
+   "provinceCode": "33",
+   "perCapita": {
+    "food": 755188,
+    "nonFood": 707108,
+    "total": 1462296
+   },
+   "province": "Jawa Tengah"
+  },
+  {
+   "id": "3401",
+   "name": "Kulon Progo",
+   "kind": "kab",
+   "provinceCode": "34",
+   "perCapita": {
+    "food": 516848,
+    "nonFood": 605298,
+    "total": 1122146
+   },
+   "province": "DI Yogyakarta"
+  },
+  {
+   "id": "3402",
+   "name": "Bantul",
+   "kind": "kab",
+   "provinceCode": "34",
+   "perCapita": {
+    "food": 717372,
+    "nonFood": 1034421,
+    "total": 1751793
+   },
+   "province": "DI Yogyakarta"
+  },
+  {
+   "id": "3403",
+   "name": "Gunungkidul",
+   "kind": "kab",
+   "provinceCode": "34",
+   "perCapita": {
+    "food": 684320,
+    "nonFood": 626057,
+    "total": 1310377
+   },
+   "province": "DI Yogyakarta"
+  },
+  {
+   "id": "3404",
+   "name": "Sleman",
+   "kind": "kab",
+   "provinceCode": "34",
+   "perCapita": {
+    "food": 935018,
+    "nonFood": 1435586,
+    "total": 2370604
+   },
+   "province": "DI Yogyakarta"
+  },
+  {
+   "id": "3471",
+   "name": "Kota Yogyakarta",
+   "kind": "kota",
+   "provinceCode": "34",
+   "perCapita": {
+    "food": 789154,
+    "nonFood": 1398523,
+    "total": 2187678
+   },
+   "province": "DI Yogyakarta"
+  },
+  {
+   "id": "3501",
+   "name": "Pacitan",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 534501,
+    "nonFood": 477180,
+    "total": 1011681
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3502",
+   "name": "Ponorogo",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 636033,
+    "nonFood": 638393,
+    "total": 1274426
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3503",
+   "name": "Trenggalek",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 575710,
+    "nonFood": 489579,
+    "total": 1065289
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3504",
+   "name": "Tulungagung",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 616718,
+    "nonFood": 511544,
+    "total": 1128262
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3505",
+   "name": "Blitar",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 683143,
+    "nonFood": 749195,
+    "total": 1432338
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3506",
+   "name": "Kediri",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 613058,
+    "nonFood": 520804,
+    "total": 1133862
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3507",
+   "name": "Malang",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 619374,
+    "nonFood": 578303,
+    "total": 1197677
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3508",
+   "name": "Lumajang",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 694707,
+    "nonFood": 435227,
+    "total": 1129934
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3509",
+   "name": "Jember",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 610853,
+    "nonFood": 501243,
+    "total": 1112097
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3510",
+   "name": "Banyuwangi",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 728123,
+    "nonFood": 706703,
+    "total": 1434826
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3511",
+   "name": "Bondowoso",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 612528,
+    "nonFood": 475584,
+    "total": 1088112
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3512",
+   "name": "Situbondo",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 521268,
+    "nonFood": 450443,
+    "total": 971711
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3513",
+   "name": "Probolinggo",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 603436,
+    "nonFood": 468089,
+    "total": 1071524
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3514",
+   "name": "Pasuruan",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 681924,
+    "nonFood": 474519,
+    "total": 1156443
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3515",
+   "name": "Sidoarjo",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 876237,
+    "nonFood": 1050587,
+    "total": 1926824
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3516",
+   "name": "Mojokerto",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 766105,
+    "nonFood": 673129,
+    "total": 1439234
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3517",
+   "name": "Jombang",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 637170,
+    "nonFood": 522345,
+    "total": 1159515
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3518",
+   "name": "Nganjuk",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 640577,
+    "nonFood": 559795,
+    "total": 1200372
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3519",
+   "name": "Madiun",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 652289,
+    "nonFood": 544040,
+    "total": 1196328
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3520",
+   "name": "Magetan",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 658252,
+    "nonFood": 651432,
+    "total": 1309684
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3521",
+   "name": "Ngawi",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 660109,
+    "nonFood": 511536,
+    "total": 1171646
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3522",
+   "name": "Bojonegoro",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 661954,
+    "nonFood": 527034,
+    "total": 1188988
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3523",
+   "name": "Tuban",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 710899,
+    "nonFood": 605214,
+    "total": 1316113
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3524",
+   "name": "Lamongan",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 742652,
+    "nonFood": 656775,
+    "total": 1399428
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3525",
+   "name": "Gresik",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 934936,
+    "nonFood": 991639,
+    "total": 1926575
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3526",
+   "name": "Bangkalan",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 567232,
+    "nonFood": 315639,
+    "total": 882871
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3527",
+   "name": "Sampang",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 508101,
+    "nonFood": 316368,
+    "total": 824469
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3528",
+   "name": "Pamekasan",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 650926,
+    "nonFood": 487698,
+    "total": 1138625
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3529",
+   "name": "Sumenep",
+   "kind": "kab",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 857786,
+    "nonFood": 677204,
+    "total": 1534990
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3571",
+   "name": "Kota Kediri",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 725051,
+    "nonFood": 864955,
+    "total": 1590006
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3572",
+   "name": "Kota Blitar",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 766886,
+    "nonFood": 867315,
+    "total": 1634201
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3573",
+   "name": "Kota Malang",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 763834,
+    "nonFood": 1126221,
+    "total": 1890055
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3574",
+   "name": "Kota Probolinggo",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 700159,
+    "nonFood": 911977,
+    "total": 1612136
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3575",
+   "name": "Kota Pasuruan",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 845668,
+    "nonFood": 870822,
+    "total": 1716490
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3576",
+   "name": "Kota Mojokerto",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 792172,
+    "nonFood": 853597,
+    "total": 1645769
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3577",
+   "name": "Kota Madiun",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 805067,
+    "nonFood": 1079651,
+    "total": 1884718
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3578",
+   "name": "Kota Surabaya",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 1145921,
+    "nonFood": 1759084,
+    "total": 2905004
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3579",
+   "name": "Kota Batu",
+   "kind": "kota",
+   "provinceCode": "35",
+   "perCapita": {
+    "food": 781257,
+    "nonFood": 1054934,
+    "total": 1836192
+   },
+   "province": "Jawa Timur"
+  },
+  {
+   "id": "3601",
+   "name": "Pandeglang",
+   "kind": "kab",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 619442,
+    "nonFood": 410282,
+    "total": 1029724
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "3602",
+   "name": "Lebak",
+   "kind": "kab",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 827100,
+    "nonFood": 426315,
+    "total": 1253414
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "3603",
+   "name": "Tangerang",
+   "kind": "kab",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 835232,
+    "nonFood": 703641,
+    "total": 1538873
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "3604",
+   "name": "Serang",
+   "kind": "kab",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 726352,
+    "nonFood": 553954,
+    "total": 1280306
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "3671",
+   "name": "Kota Tangerang",
+   "kind": "kota",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 1075072,
+    "nonFood": 1247910,
+    "total": 2322982
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "3672",
+   "name": "Kota Cilegon",
+   "kind": "kota",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 929076,
+    "nonFood": 1168805,
+    "total": 2097881
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "3673",
+   "name": "Kota Serang",
+   "kind": "kota",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 830335,
+    "nonFood": 802543,
+    "total": 1632878
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "3674",
+   "name": "Kota Tangerang Selatan",
+   "kind": "kota",
+   "provinceCode": "36",
+   "perCapita": {
+    "food": 1003151,
+    "nonFood": 1656976,
+    "total": 2660127
+   },
+   "province": "Banten"
+  },
+  {
+   "id": "5101",
+   "name": "Jembrana",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 671890,
+    "nonFood": 643357,
+    "total": 1315247
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5102",
+   "name": "Tabanan",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 727267,
+    "nonFood": 992638,
+    "total": 1719905
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5103",
+   "name": "Badung",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 1098546,
+    "nonFood": 1611184,
+    "total": 2709730
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5104",
+   "name": "Gianyar",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 888989,
+    "nonFood": 1392447,
+    "total": 2281435
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5105",
+   "name": "Klungkung",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 756838,
+    "nonFood": 760258,
+    "total": 1517096
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5106",
+   "name": "Bangli",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 713316,
+    "nonFood": 671354,
+    "total": 1384669
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5107",
+   "name": "Karang Asem",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 529157,
+    "nonFood": 551100,
+    "total": 1080257
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5108",
+   "name": "Buleleng",
+   "kind": "kab",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 587792,
+    "nonFood": 516982,
+    "total": 1104774
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5171",
+   "name": "Kota Denpasar",
+   "kind": "kota",
+   "provinceCode": "51",
+   "perCapita": {
+    "food": 992516,
+    "nonFood": 1655455,
+    "total": 2647971
+   },
+   "province": "Bali"
+  },
+  {
+   "id": "5201",
+   "name": "Lombok Barat",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 711279,
+    "nonFood": 518475,
+    "total": 1229755
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5202",
+   "name": "Lombok Tengah",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 734281,
+    "nonFood": 627568,
+    "total": 1361849
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5203",
+   "name": "Lombok Timur",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 752722,
+    "nonFood": 580581,
+    "total": 1333303
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5204",
+   "name": "Sumbawa",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 817763,
+    "nonFood": 701584,
+    "total": 1519347
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5205",
+   "name": "Dompu",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 711776,
+    "nonFood": 526518,
+    "total": 1238295
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5206",
+   "name": "Bima",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 620715,
+    "nonFood": 417647,
+    "total": 1038362
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5207",
+   "name": "Sumbawa Barat",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 1083376,
+    "nonFood": 964294,
+    "total": 2047670
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5208",
+   "name": "Lombok Utara",
+   "kind": "kab",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 703997,
+    "nonFood": 430211,
+    "total": 1134207
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5271",
+   "name": "Kota Mataram",
+   "kind": "kota",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 956761,
+    "nonFood": 1127504,
+    "total": 2084265
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5272",
+   "name": "Kota Bima",
+   "kind": "kota",
+   "provinceCode": "52",
+   "perCapita": {
+    "food": 734190,
+    "nonFood": 735812,
+    "total": 1470002
+   },
+   "province": "Nusa Tenggara Barat"
+  },
+  {
+   "id": "5301",
+   "name": "Sumba Barat",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 516144,
+    "nonFood": 459904,
+    "total": 976049
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5302",
+   "name": "Sumba Timur",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 791700,
+    "nonFood": 634103,
+    "total": 1425803
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5303",
+   "name": "Kupang",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 520371,
+    "nonFood": 396227,
+    "total": 916599
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5304",
+   "name": "Timor Tengah Selatan",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 572740,
+    "nonFood": 482302,
+    "total": 1055041
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5305",
+   "name": "Timor Tengah Utara",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 521659,
+    "nonFood": 452531,
+    "total": 974190
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5306",
+   "name": "Belu",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 478110,
+    "nonFood": 431489,
+    "total": 909599
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5307",
+   "name": "Alor",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 491244,
+    "nonFood": 325346,
+    "total": 816590
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5308",
+   "name": "Lembata",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 515641,
+    "nonFood": 412577,
+    "total": 928218
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5309",
+   "name": "Flores Timur",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 552412,
+    "nonFood": 397626,
+    "total": 950038
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5310",
+   "name": "Sikka",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 513593,
+    "nonFood": 442520,
+    "total": 956113
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5311",
+   "name": "Ende",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 538303,
+    "nonFood": 467972,
+    "total": 1006275
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5312",
+   "name": "Ngada",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 645388,
+    "nonFood": 501939,
+    "total": 1147327
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5313",
+   "name": "Manggarai",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 590125,
+    "nonFood": 414907,
+    "total": 1005032
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5314",
+   "name": "Rote Ndao",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 421058,
+    "nonFood": 436583,
+    "total": 857641
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5315",
+   "name": "Manggarai Barat",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 577923,
+    "nonFood": 483092,
+    "total": 1061015
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5316",
+   "name": "Sumba Tengah",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 605092,
+    "nonFood": 388344,
+    "total": 993436
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5317",
+   "name": "Sumba Barat Daya",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 540493,
+    "nonFood": 314970,
+    "total": 855462
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5318",
+   "name": "Nagekeo",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 541408,
+    "nonFood": 396988,
+    "total": 938396
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5319",
+   "name": "Manggarai Timur",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 542077,
+    "nonFood": 310535,
+    "total": 852612
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5320",
+   "name": "Sabu Raijua",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 705803,
+    "nonFood": 467200,
+    "total": 1173004
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5321",
+   "name": "Malaka",
+   "kind": "kab",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 507603,
+    "nonFood": 467558,
+    "total": 975162
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "5371",
+   "name": "Kota Kupang",
+   "kind": "kota",
+   "provinceCode": "53",
+   "perCapita": {
+    "food": 623902,
+    "nonFood": 872723,
+    "total": 1496625
+   },
+   "province": "Nusa Tenggara Timur"
+  },
+  {
+   "id": "6101",
+   "name": "Sambas",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 716124,
+    "nonFood": 576623,
+    "total": 1292748
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6102",
+   "name": "Bengkayang",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 685852,
+    "nonFood": 494418,
+    "total": 1180270
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6103",
+   "name": "Landak",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 673177,
+    "nonFood": 511305,
+    "total": 1184482
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6104",
+   "name": "Mempawah",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 681507,
+    "nonFood": 516626,
+    "total": 1198133
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6105",
+   "name": "Sanggau",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 687565,
+    "nonFood": 588287,
+    "total": 1275852
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6106",
+   "name": "Ketapang",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 865486,
+    "nonFood": 677332,
+    "total": 1542818
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6107",
+   "name": "Sintang",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 851199,
+    "nonFood": 668171,
+    "total": 1519370
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6108",
+   "name": "Kapuas Hulu",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 810775,
+    "nonFood": 575084,
+    "total": 1385859
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6109",
+   "name": "Sekadau",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 1023808,
+    "nonFood": 607913,
+    "total": 1631721
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6110",
+   "name": "Melawi",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 675780,
+    "nonFood": 584365,
+    "total": 1260145
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6111",
+   "name": "Kayong Utara",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 698018,
+    "nonFood": 551271,
+    "total": 1249289
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6112",
+   "name": "Kubu Raya",
+   "kind": "kab",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 708157,
+    "nonFood": 590003,
+    "total": 1298160
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6171",
+   "name": "Kota Pontianak",
+   "kind": "kota",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 923538,
+    "nonFood": 1262124,
+    "total": 2185662
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6172",
+   "name": "Kota Singkawang",
+   "kind": "kota",
+   "provinceCode": "61",
+   "perCapita": {
+    "food": 841498,
+    "nonFood": 945228,
+    "total": 1786726
+   },
+   "province": "Kalimantan Barat"
+  },
+  {
+   "id": "6201",
+   "name": "Kotawaringin Barat",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 926429,
+    "nonFood": 832732,
+    "total": 1759161
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6202",
+   "name": "Kotawaringin Timur",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 835842,
+    "nonFood": 694113,
+    "total": 1529955
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6203",
+   "name": "Kapuas",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 654247,
+    "nonFood": 514312,
+    "total": 1168559
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6204",
+   "name": "Barito Selatan",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 753000,
+    "nonFood": 579622,
+    "total": 1332621
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6205",
+   "name": "Barito Utara",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 767174,
+    "nonFood": 836570,
+    "total": 1603744
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6206",
+   "name": "Sukamara",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 995949,
+    "nonFood": 831977,
+    "total": 1827926
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6207",
+   "name": "Lamandau",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 1043294,
+    "nonFood": 1051060,
+    "total": 2094354
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6208",
+   "name": "Seruyan",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 921069,
+    "nonFood": 650228,
+    "total": 1571297
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6209",
+   "name": "Katingan",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 926380,
+    "nonFood": 683180,
+    "total": 1609560
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6210",
+   "name": "Pulang Pisau",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 841845,
+    "nonFood": 710256,
+    "total": 1552101
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6211",
+   "name": "Gunung Mas",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 895546,
+    "nonFood": 688397,
+    "total": 1583944
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6212",
+   "name": "Barito Timur",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 904085,
+    "nonFood": 877480,
+    "total": 1781565
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6213",
+   "name": "Murung Raya",
+   "kind": "kab",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 885046,
+    "nonFood": 676922,
+    "total": 1561967
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6271",
+   "name": "Kota Palangka Raya",
+   "kind": "kota",
+   "provinceCode": "62",
+   "perCapita": {
+    "food": 861967,
+    "nonFood": 1071442,
+    "total": 1933409
+   },
+   "province": "Kalimantan Tengah"
+  },
+  {
+   "id": "6301",
+   "name": "Tanah Laut",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 767831,
+    "nonFood": 636606,
+    "total": 1404437
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6302",
+   "name": "Kota Baru",
+   "kind": "kota",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 816784,
+    "nonFood": 635339,
+    "total": 1452123
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6303",
+   "name": "Banjar",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 790081,
+    "nonFood": 715862,
+    "total": 1505943
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6304",
+   "name": "Barito Kuala",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 734343,
+    "nonFood": 592593,
+    "total": 1326935
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6305",
+   "name": "Tapin",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 847045,
+    "nonFood": 755324,
+    "total": 1602370
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6306",
+   "name": "Hulu Sungai Selatan",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 693148,
+    "nonFood": 613931,
+    "total": 1307079
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6307",
+   "name": "Hulu Sungai Tengah",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 926060,
+    "nonFood": 566798,
+    "total": 1492858
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6308",
+   "name": "Hulu Sungai Utara",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 663653,
+    "nonFood": 560244,
+    "total": 1223897
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6309",
+   "name": "Tabalong",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 1046446,
+    "nonFood": 1063953,
+    "total": 2110399
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6310",
+   "name": "Tanah Bumbu",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 915398,
+    "nonFood": 948387,
+    "total": 1863785
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6311",
+   "name": "Balangan",
+   "kind": "kab",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 790762,
+    "nonFood": 785121,
+    "total": 1575883
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6371",
+   "name": "Kota Banjarmasin",
+   "kind": "kota",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 818361,
+    "nonFood": 912167,
+    "total": 1730528
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6372",
+   "name": "Kota Banjar Baru",
+   "kind": "kota",
+   "provinceCode": "63",
+   "perCapita": {
+    "food": 943781,
+    "nonFood": 1100751,
+    "total": 2044532
+   },
+   "province": "Kalimantan Selatan"
+  },
+  {
+   "id": "6401",
+   "name": "Paser",
+   "kind": "kab",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 873834,
+    "nonFood": 834749,
+    "total": 1708582
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6402",
+   "name": "Kutai Barat",
+   "kind": "kab",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 959711,
+    "nonFood": 957391,
+    "total": 1917102
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6403",
+   "name": "Kutai Kartanegara",
+   "kind": "kab",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 912088,
+    "nonFood": 913353,
+    "total": 1825441
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6404",
+   "name": "Kutai Timur",
+   "kind": "kab",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 1036549,
+    "nonFood": 1127517,
+    "total": 2164066
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6405",
+   "name": "Berau",
+   "kind": "kab",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 994927,
+    "nonFood": 1252842,
+    "total": 2247769
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6409",
+   "name": "Penajam Paser Utara",
+   "kind": "kab",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 911325,
+    "nonFood": 1120675,
+    "total": 2032000
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6411",
+   "name": "Mahakam Ulu",
+   "kind": "kab",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 977726,
+    "nonFood": 817073,
+    "total": 1794799
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6471",
+   "name": "Kota Balikpapan",
+   "kind": "kota",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 1018331,
+    "nonFood": 1516917,
+    "total": 2535248
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6472",
+   "name": "Kota Samarinda",
+   "kind": "kota",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 916417,
+    "nonFood": 1181252,
+    "total": 2097669
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6474",
+   "name": "Kota Bontang",
+   "kind": "kota",
+   "provinceCode": "64",
+   "perCapita": {
+    "food": 1042229,
+    "nonFood": 1617463,
+    "total": 2659692
+   },
+   "province": "Kalimantan Timur"
+  },
+  {
+   "id": "6501",
+   "name": "Malinau",
+   "kind": "kab",
+   "provinceCode": "65",
+   "perCapita": {
+    "food": 841290,
+    "nonFood": 818183,
+    "total": 1659473
+   },
+   "province": "Kalimantan Utara"
+  },
+  {
+   "id": "6502",
+   "name": "Bulungan",
+   "kind": "kab",
+   "provinceCode": "65",
+   "perCapita": {
+    "food": 989854,
+    "nonFood": 1028204,
+    "total": 2018058
+   },
+   "province": "Kalimantan Utara"
+  },
+  {
+   "id": "6503",
+   "name": "Tana Tidung",
+   "kind": "kab",
+   "provinceCode": "65",
+   "perCapita": {
+    "food": 975976,
+    "nonFood": 1012523,
+    "total": 1988499
+   },
+   "province": "Kalimantan Utara"
+  },
+  {
+   "id": "6504",
+   "name": "Nunukan",
+   "kind": "kab",
+   "provinceCode": "65",
+   "perCapita": {
+    "food": 739037,
+    "nonFood": 751284,
+    "total": 1490321
+   },
+   "province": "Kalimantan Utara"
+  },
+  {
+   "id": "6571",
+   "name": "Kota Tarakan",
+   "kind": "kota",
+   "provinceCode": "65",
+   "perCapita": {
+    "food": 827354,
+    "nonFood": 936059,
+    "total": 1763413
+   },
+   "province": "Kalimantan Utara"
+  },
+  {
+   "id": "7101",
+   "name": "Bolaang Mongondow",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 674943,
+    "nonFood": 567681,
+    "total": 1242625
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7102",
+   "name": "Minahasa",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 868073,
+    "nonFood": 783639,
+    "total": 1651712
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7103",
+   "name": "Kepulauan Sangihe",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 564604,
+    "nonFood": 475347,
+    "total": 1039951
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7104",
+   "name": "Kepulauan Talaud",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 585768,
+    "nonFood": 519719,
+    "total": 1105487
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7105",
+   "name": "Minahasa Selatan",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 752304,
+    "nonFood": 550035,
+    "total": 1302339
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7106",
+   "name": "Minahasa Utara",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 681361,
+    "nonFood": 697525,
+    "total": 1378886
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7107",
+   "name": "Bolaang Mongondow Utara",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 532315,
+    "nonFood": 516025,
+    "total": 1048340
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7108",
+   "name": "Siau Tagulandang Biaro",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 609988,
+    "nonFood": 585476,
+    "total": 1195464
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7109",
+   "name": "Minahasa Tenggara",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 761389,
+    "nonFood": 664903,
+    "total": 1426292
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7110",
+   "name": "Bolaang Mongondow Selatan",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 538007,
+    "nonFood": 436584,
+    "total": 974591
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7111",
+   "name": "Bolaang Mongondow Timur",
+   "kind": "kab",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 674721,
+    "nonFood": 580906,
+    "total": 1255627
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7171",
+   "name": "Kota Manado",
+   "kind": "kota",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 753145,
+    "nonFood": 857863,
+    "total": 1611008
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7172",
+   "name": "Kota Bitung",
+   "kind": "kota",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 727956,
+    "nonFood": 760265,
+    "total": 1488221
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7173",
+   "name": "Kota Tomohon",
+   "kind": "kota",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 759048,
+    "nonFood": 926390,
+    "total": 1685439
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7174",
+   "name": "Kota Kotamobagu",
+   "kind": "kota",
+   "provinceCode": "71",
+   "perCapita": {
+    "food": 753655,
+    "nonFood": 776354,
+    "total": 1530010
+   },
+   "province": "Sulawesi Utara"
+  },
+  {
+   "id": "7201",
+   "name": "Banggai Kepulauan",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 590599,
+    "nonFood": 470216,
+    "total": 1060815
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7202",
+   "name": "Banggai",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 672434,
+    "nonFood": 624075,
+    "total": 1296509
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7203",
+   "name": "Morowali",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 777161,
+    "nonFood": 816392,
+    "total": 1593553
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7204",
+   "name": "Poso",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 753750,
+    "nonFood": 711363,
+    "total": 1465113
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7205",
+   "name": "Donggala",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 571634,
+    "nonFood": 488837,
+    "total": 1060471
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7206",
+   "name": "Toli-Toli",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 514799,
+    "nonFood": 499368,
+    "total": 1014167
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7207",
+   "name": "Buol",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 571876,
+    "nonFood": 508979,
+    "total": 1080855
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7208",
+   "name": "Parigi Moutong",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 643785,
+    "nonFood": 549639,
+    "total": 1193425
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7209",
+   "name": "Tojo Una-Una",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 543492,
+    "nonFood": 454128,
+    "total": 997620
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7210",
+   "name": "Sigi",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 638993,
+    "nonFood": 518677,
+    "total": 1157670
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7211",
+   "name": "Banggai Laut",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 601122,
+    "nonFood": 440994,
+    "total": 1042115
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7212",
+   "name": "Morowali Utara",
+   "kind": "kab",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 865163,
+    "nonFood": 652210,
+    "total": 1517373
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7271",
+   "name": "Kota Palu",
+   "kind": "kota",
+   "provinceCode": "72",
+   "perCapita": {
+    "food": 689991,
+    "nonFood": 892581,
+    "total": 1582572
+   },
+   "province": "Sulawesi Tengah"
+  },
+  {
+   "id": "7301",
+   "name": "Kepulauan Selayar",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 597348,
+    "nonFood": 465897,
+    "total": 1063244
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7302",
+   "name": "Bulukumba",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 851747,
+    "nonFood": 730465,
+    "total": 1582212
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7303",
+   "name": "Bantaeng",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 784169,
+    "nonFood": 633819,
+    "total": 1417988
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7304",
+   "name": "Jeneponto",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 489370,
+    "nonFood": 346051,
+    "total": 835421
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7305",
+   "name": "Takalar",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 468985,
+    "nonFood": 439800,
+    "total": 908785
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7306",
+   "name": "Gowa",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 646893,
+    "nonFood": 659902,
+    "total": 1306795
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7307",
+   "name": "Sinjai",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 622503,
+    "nonFood": 563790,
+    "total": 1186293
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7308",
+   "name": "Maros",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 634257,
+    "nonFood": 691190,
+    "total": 1325446
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7309",
+   "name": "Pangkajene Dan Kepulauan",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 807657,
+    "nonFood": 683316,
+    "total": 1490973
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7310",
+   "name": "Barru",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 550502,
+    "nonFood": 610172,
+    "total": 1160674
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7311",
+   "name": "Bone",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 443325,
+    "nonFood": 505952,
+    "total": 949278
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7312",
+   "name": "Soppeng",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 607378,
+    "nonFood": 558704,
+    "total": 1166082
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7313",
+   "name": "Wajo",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 638924,
+    "nonFood": 657253,
+    "total": 1296176
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7314",
+   "name": "Sidenreng Rappang",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 675273,
+    "nonFood": 717962,
+    "total": 1393234
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7315",
+   "name": "Pinrang",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 637729,
+    "nonFood": 559660,
+    "total": 1197389
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7316",
+   "name": "Enrekang",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 812781,
+    "nonFood": 668062,
+    "total": 1480843
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7317",
+   "name": "Luwu",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 600816,
+    "nonFood": 540834,
+    "total": 1141650
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7318",
+   "name": "Tana Toraja",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 599717,
+    "nonFood": 485892,
+    "total": 1085608
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7322",
+   "name": "Luwu Utara",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 713254,
+    "nonFood": 672011,
+    "total": 1385265
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7325",
+   "name": "Luwu Timur",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 805377,
+    "nonFood": 821038,
+    "total": 1626415
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7326",
+   "name": "Toraja Utara",
+   "kind": "kab",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 700047,
+    "nonFood": 547278,
+    "total": 1247325
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7371",
+   "name": "Kota Makassar",
+   "kind": "kota",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 755452,
+    "nonFood": 1086659,
+    "total": 1842111
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7372",
+   "name": "Kota Parepare",
+   "kind": "kota",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 743633,
+    "nonFood": 898426,
+    "total": 1642059
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7373",
+   "name": "Kota Palopo",
+   "kind": "kota",
+   "provinceCode": "73",
+   "perCapita": {
+    "food": 745750,
+    "nonFood": 715367,
+    "total": 1461117
+   },
+   "province": "Sulawesi Selatan"
+  },
+  {
+   "id": "7401",
+   "name": "Buton",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 465335,
+    "nonFood": 347326,
+    "total": 812661
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7402",
+   "name": "Muna",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 467381,
+    "nonFood": 447541,
+    "total": 914923
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7403",
+   "name": "Konawe",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 671134,
+    "nonFood": 596170,
+    "total": 1267304
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7404",
+   "name": "Kolaka",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 813625,
+    "nonFood": 763647,
+    "total": 1577273
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7405",
+   "name": "Konawe Selatan",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 530984,
+    "nonFood": 500320,
+    "total": 1031304
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7406",
+   "name": "Bombana",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 675959,
+    "nonFood": 592595,
+    "total": 1268554
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7407",
+   "name": "Wakatobi",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 645699,
+    "nonFood": 627260,
+    "total": 1272959
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7408",
+   "name": "Kolaka Utara",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 785919,
+    "nonFood": 805703,
+    "total": 1591622
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7409",
+   "name": "Buton Utara",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 545079,
+    "nonFood": 455694,
+    "total": 1000773
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7410",
+   "name": "Konawe Utara",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 888502,
+    "nonFood": 1030732,
+    "total": 1919233
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7411",
+   "name": "Kolaka Timur",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 714102,
+    "nonFood": 892097,
+    "total": 1606198
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7412",
+   "name": "Konawe Kepulauan",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 522719,
+    "nonFood": 492643,
+    "total": 1015362
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7413",
+   "name": "Muna Barat",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 514814,
+    "nonFood": 391767,
+    "total": 906580
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7414",
+   "name": "Buton Tengah",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 461786,
+    "nonFood": 349105,
+    "total": 810891
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7415",
+   "name": "Buton Selatan",
+   "kind": "kab",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 446550,
+    "nonFood": 324724,
+    "total": 771274
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7471",
+   "name": "Kota Kendari",
+   "kind": "kota",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 783698,
+    "nonFood": 1032784,
+    "total": 1816482
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7472",
+   "name": "Kota Baubau",
+   "kind": "kota",
+   "provinceCode": "74",
+   "perCapita": {
+    "food": 628218,
+    "nonFood": 820643,
+    "total": 1448861
+   },
+   "province": "Sulawesi Tenggara"
+  },
+  {
+   "id": "7501",
+   "name": "Boalemo",
+   "kind": "kab",
+   "provinceCode": "75",
+   "perCapita": {
+    "food": 669808,
+    "nonFood": 553886,
+    "total": 1223694
+   },
+   "province": "Gorontalo"
+  },
+  {
+   "id": "7502",
+   "name": "Gorontalo",
+   "kind": "kab",
+   "provinceCode": "75",
+   "perCapita": {
+    "food": 624238,
+    "nonFood": 575238,
+    "total": 1199476
+   },
+   "province": "Gorontalo"
+  },
+  {
+   "id": "7503",
+   "name": "Pohuwato",
+   "kind": "kab",
+   "provinceCode": "75",
+   "perCapita": {
+    "food": 595200,
+    "nonFood": 459869,
+    "total": 1055069
+   },
+   "province": "Gorontalo"
+  },
+  {
+   "id": "7504",
+   "name": "Bone Bolango",
+   "kind": "kab",
+   "provinceCode": "75",
+   "perCapita": {
+    "food": 614170,
+    "nonFood": 681096,
+    "total": 1295266
+   },
+   "province": "Gorontalo"
+  },
+  {
+   "id": "7505",
+   "name": "Gorontalo Utara",
+   "kind": "kab",
+   "provinceCode": "75",
+   "perCapita": {
+    "food": 591930,
+    "nonFood": 548300,
+    "total": 1140231
+   },
+   "province": "Gorontalo"
+  },
+  {
+   "id": "7571",
+   "name": "Kota Gorontalo",
+   "kind": "kota",
+   "provinceCode": "75",
+   "perCapita": {
+    "food": 773508,
+    "nonFood": 1102967,
+    "total": 1876475
+   },
+   "province": "Gorontalo"
+  },
+  {
+   "id": "7601",
+   "name": "Majene",
+   "kind": "kab",
+   "provinceCode": "76",
+   "perCapita": {
+    "food": 542507,
+    "nonFood": 455405,
+    "total": 997912
+   },
+   "province": "Sulawesi Barat"
+  },
+  {
+   "id": "7602",
+   "name": "Polewali Mandar",
+   "kind": "kab",
+   "provinceCode": "76",
+   "perCapita": {
+    "food": 597512,
+    "nonFood": 425000,
+    "total": 1022511
+   },
+   "province": "Sulawesi Barat"
+  },
+  {
+   "id": "7603",
+   "name": "Mamasa",
+   "kind": "kab",
+   "provinceCode": "76",
+   "perCapita": {
+    "food": 441884,
+    "nonFood": 317430,
+    "total": 759314
+   },
+   "province": "Sulawesi Barat"
+  },
+  {
+   "id": "7604",
+   "name": "Mamuju",
+   "kind": "kab",
+   "provinceCode": "76",
+   "perCapita": {
+    "food": 549888,
+    "nonFood": 590028,
+    "total": 1139916
+   },
+   "province": "Sulawesi Barat"
+  },
+  {
+   "id": "7605",
+   "name": "Pasangkayu",
+   "kind": "kab",
+   "provinceCode": "76",
+   "perCapita": {
+    "food": 714424,
+    "nonFood": 665740,
+    "total": 1380164
+   },
+   "province": "Sulawesi Barat"
+  },
+  {
+   "id": "7606",
+   "name": "Mamuju Tengah",
+   "kind": "kab",
+   "provinceCode": "76",
+   "perCapita": {
+    "food": 572158,
+    "nonFood": 515737,
+    "total": 1087894
+   },
+   "province": "Sulawesi Barat"
+  },
+  {
+   "id": "8101",
+   "name": "Kepulauan Tanimbar",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 534105,
+    "nonFood": 459749,
+    "total": 993854
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8102",
+   "name": "Maluku Tenggara",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 560217,
+    "nonFood": 544704,
+    "total": 1104922
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8103",
+   "name": "Maluku Tengah",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 711614,
+    "nonFood": 662532,
+    "total": 1374146
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8104",
+   "name": "Buru",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 690747,
+    "nonFood": 741066,
+    "total": 1431814
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8105",
+   "name": "Kepulauan Aru",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 564106,
+    "nonFood": 476475,
+    "total": 1040581
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8106",
+   "name": "Seram Bagian Barat",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 563622,
+    "nonFood": 456179,
+    "total": 1019800
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8107",
+   "name": "Seram Bagian Timur",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 548122,
+    "nonFood": 471705,
+    "total": 1019827
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8108",
+   "name": "Maluku Barat Daya",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 675469,
+    "nonFood": 476335,
+    "total": 1151803
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8109",
+   "name": "Buru Selatan",
+   "kind": "kab",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 469697,
+    "nonFood": 417747,
+    "total": 887444
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8171",
+   "name": "Kota Ambon",
+   "kind": "kota",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 828521,
+    "nonFood": 1130637,
+    "total": 1959157
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8172",
+   "name": "Kota Tual",
+   "kind": "kota",
+   "provinceCode": "81",
+   "perCapita": {
+    "food": 651551,
+    "nonFood": 594718,
+    "total": 1246269
+   },
+   "province": "Maluku"
+  },
+  {
+   "id": "8201",
+   "name": "Halmahera Barat",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 603955,
+    "nonFood": 502955,
+    "total": 1106910
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8202",
+   "name": "Halmahera Tengah",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 980994,
+    "nonFood": 1020166,
+    "total": 2001160
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8203",
+   "name": "Kepulauan Sula",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 508702,
+    "nonFood": 437075,
+    "total": 945777
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8204",
+   "name": "Halmahera Selatan",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 716600,
+    "nonFood": 531428,
+    "total": 1248028
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8205",
+   "name": "Halmahera Utara",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 711828,
+    "nonFood": 732058,
+    "total": 1443885
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8206",
+   "name": "Halmahera Timur",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 834989,
+    "nonFood": 740938,
+    "total": 1575927
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8207",
+   "name": "Pulau Morotai",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 623696,
+    "nonFood": 531192,
+    "total": 1154888
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8208",
+   "name": "Pulau Taliabu",
+   "kind": "kab",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 630022,
+    "nonFood": 469667,
+    "total": 1099688
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8271",
+   "name": "Kota Ternate",
+   "kind": "kota",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 944887,
+    "nonFood": 1212181,
+    "total": 2157068
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "8272",
+   "name": "Kota Tidore Kepulauan",
+   "kind": "kota",
+   "provinceCode": "82",
+   "perCapita": {
+    "food": 770260,
+    "nonFood": 842363,
+    "total": 1612623
+   },
+   "province": "Maluku Utara"
+  },
+  {
+   "id": "9101",
+   "name": "Fakfak",
+   "kind": "kab",
+   "provinceCode": "91",
+   "perCapita": {
+    "food": 695481,
+    "nonFood": 688569,
+    "total": 1384050
+   },
+   "province": "Papua Barat"
+  },
+  {
+   "id": "9102",
+   "name": "Kaimana",
+   "kind": "kab",
+   "provinceCode": "91",
+   "perCapita": {
+    "food": 761799,
+    "nonFood": 741885,
+    "total": 1503684
+   },
+   "province": "Papua Barat"
+  },
+  {
+   "id": "9103",
+   "name": "Teluk Wondama",
+   "kind": "kab",
+   "provinceCode": "91",
+   "perCapita": {
+    "food": 843776,
+    "nonFood": 714881,
+    "total": 1558657
+   },
+   "province": "Papua Barat"
+  },
+  {
+   "id": "9104",
+   "name": "Teluk Bintuni",
+   "kind": "kab",
+   "provinceCode": "91",
+   "perCapita": {
+    "food": 1038553,
+    "nonFood": 1050262,
+    "total": 2088815
+   },
+   "province": "Papua Barat"
+  },
+  {
+   "id": "9105",
+   "name": "Manokwari",
+   "kind": "kab",
+   "provinceCode": "91",
+   "perCapita": {
+    "food": 1002818,
+    "nonFood": 908927,
+    "total": 1911745
+   },
+   "province": "Papua Barat"
+  },
+  {
+   "id": "9111",
+   "name": "Manokwari Selatan",
+   "kind": "kab",
+   "provinceCode": "91",
+   "perCapita": {
+    "food": 927422,
+    "nonFood": 916805,
+    "total": 1844228
+   },
+   "province": "Papua Barat"
+  },
+  {
+   "id": "9112",
+   "name": "Pegunungan Arfak",
+   "kind": "kab",
+   "provinceCode": "91",
+   "perCapita": {
+    "food": 600004,
+    "nonFood": 524750,
+    "total": 1124754
+   },
+   "province": "Papua Barat"
+  },
+  {
+   "id": "9201",
+   "name": "Raja Ampat",
+   "kind": "kab",
+   "provinceCode": "92",
+   "perCapita": {
+    "food": 725369,
+    "nonFood": 791684,
+    "total": 1517054
+   },
+   "province": "Papua Barat Daya"
+  },
+  {
+   "id": "9202",
+   "name": "Sorong",
+   "kind": "kab",
+   "provinceCode": "92",
+   "perCapita": {
+    "food": 808806,
+    "nonFood": 991960,
+    "total": 1800766
+   },
+   "province": "Papua Barat Daya"
+  },
+  {
+   "id": "9203",
+   "name": "Sorong Selatan",
+   "kind": "kab",
+   "provinceCode": "92",
+   "perCapita": {
+    "food": 639588,
+    "nonFood": 748839,
+    "total": 1388428
+   },
+   "province": "Papua Barat Daya"
+  },
+  {
+   "id": "9204",
+   "name": "Maybrat",
+   "kind": "kab",
+   "provinceCode": "92",
+   "perCapita": {
+    "food": 1465831,
+    "nonFood": 1396697,
+    "total": 2862528
+   },
+   "province": "Papua Barat Daya"
+  },
+  {
+   "id": "9205",
+   "name": "Tambrauw",
+   "kind": "kab",
+   "provinceCode": "92",
+   "perCapita": {
+    "food": 822011,
+    "nonFood": 707275,
+    "total": 1529286
+   },
+   "province": "Papua Barat Daya"
+  },
+  {
+   "id": "9271",
+   "name": "Kota Sorong",
+   "kind": "kota",
+   "provinceCode": "92",
+   "perCapita": {
+    "food": 843049,
+    "nonFood": 961976,
+    "total": 1805025
+   },
+   "province": "Papua Barat Daya"
+  },
+  {
+   "id": "9403",
+   "name": "Jayapura",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 969621,
+    "nonFood": 1092378,
+    "total": 2061998
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9408",
+   "name": "Kepulauan Yapen",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 830711,
+    "nonFood": 789339,
+    "total": 1620050
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9409",
+   "name": "Biak Numfor",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 622106,
+    "nonFood": 685140,
+    "total": 1307246
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9419",
+   "name": "Sarmi",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 859403,
+    "nonFood": 713790,
+    "total": 1573193
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9420",
+   "name": "Keerom",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 865899,
+    "nonFood": 1041256,
+    "total": 1907155
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9426",
+   "name": "Waropen",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 639896,
+    "nonFood": 720630,
+    "total": 1360526
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9427",
+   "name": "Supiori",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 631545,
+    "nonFood": 681741,
+    "total": 1313285
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9428",
+   "name": "Mamberamo Raya",
+   "kind": "kab",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 653461,
+    "nonFood": 525515,
+    "total": 1178976
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9471",
+   "name": "Kota Jayapura",
+   "kind": "kota",
+   "provinceCode": "94",
+   "perCapita": {
+    "food": 913973,
+    "nonFood": 1248432,
+    "total": 2162406
+   },
+   "province": "Papua"
+  },
+  {
+   "id": "9501",
+   "name": "Merauke",
+   "kind": "kab",
+   "provinceCode": "95",
+   "perCapita": {
+    "food": 1029528,
+    "nonFood": 1034980,
+    "total": 2064508
+   },
+   "province": "Papua Selatan"
+  },
+  {
+   "id": "9502",
+   "name": "Boven Digoel",
+   "kind": "kab",
+   "provinceCode": "95",
+   "perCapita": {
+    "food": 636277,
+    "nonFood": 466288,
+    "total": 1102565
+   },
+   "province": "Papua Selatan"
+  },
+  {
+   "id": "9503",
+   "name": "Mappi",
+   "kind": "kab",
+   "provinceCode": "95",
+   "perCapita": {
+    "food": 581396,
+    "nonFood": 359455,
+    "total": 940851
+   },
+   "province": "Papua Selatan"
+  },
+  {
+   "id": "9504",
+   "name": "Asmat",
+   "kind": "kab",
+   "provinceCode": "95",
+   "perCapita": {
+    "food": 636306,
+    "nonFood": 499344,
+    "total": 1135651
+   },
+   "province": "Papua Selatan"
+  },
+  {
+   "id": "9601",
+   "name": "Mimika",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 1051671,
+    "nonFood": 857729,
+    "total": 1909400
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9602",
+   "name": "Dogiyai",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 546595,
+    "nonFood": 302652,
+    "total": 849247
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9603",
+   "name": "Deiyai",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 612320,
+    "nonFood": 330835,
+    "total": 943154
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9604",
+   "name": "Nabire",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 956316,
+    "nonFood": 1058383,
+    "total": 2014699
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9605",
+   "name": "Paniai",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 655850,
+    "nonFood": 362297,
+    "total": 1018147
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9606",
+   "name": "Intan Jaya",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 1135824,
+    "nonFood": 370278,
+    "total": 1506102
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9607",
+   "name": "Puncak",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 710873,
+    "nonFood": 251345,
+    "total": 962218
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9608",
+   "name": "Puncak Jaya",
+   "kind": "kab",
+   "provinceCode": "96",
+   "perCapita": {
+    "food": 1201930,
+    "nonFood": 617158,
+    "total": 1819089
+   },
+   "province": "Papua Tengah"
+  },
+  {
+   "id": "9701",
+   "name": "Nduga",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 1192522,
+    "nonFood": 566307,
+    "total": 1758829
+   },
+   "province": "Papua Pegunungan"
+  },
+  {
+   "id": "9702",
+   "name": "Jayawijaya",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 1458127,
+    "nonFood": 995787,
+    "total": 2453914
+   },
+   "province": "Papua Pegunungan"
+  },
+  {
+   "id": "9703",
+   "name": "Lanny Jaya",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 1719835,
+    "nonFood": 931543,
+    "total": 2651378
+   },
+   "province": "Papua Pegunungan"
+  },
+  {
+   "id": "9704",
+   "name": "Tolikara",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 944486,
+    "nonFood": 303378,
+    "total": 1247864
+   },
+   "province": "Papua Pegunungan"
+  },
+  {
+   "id": "9705",
+   "name": "Mamberamo Tengah",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 1042062,
+    "nonFood": 434608,
+    "total": 1476670
+   },
+   "province": "Papua Pegunungan"
+  },
+  {
+   "id": "9706",
+   "name": "Yalimo",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 1258430,
+    "nonFood": 665067,
+    "total": 1923497
+   },
+   "province": "Papua Pegunungan"
+  },
+  {
+   "id": "9707",
+   "name": "Yahukimo",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 927744,
+    "nonFood": 468300,
+    "total": 1396044
+   },
+   "province": "Papua Pegunungan"
+  },
+  {
+   "id": "9708",
+   "name": "Pegunungan Bintang",
+   "kind": "kab",
+   "provinceCode": "97",
+   "perCapita": {
+    "food": 1187860,
+    "nonFood": 894386,
+    "total": 2082245
+   },
+   "province": "Papua Pegunungan"
+  }
+ ]
+}

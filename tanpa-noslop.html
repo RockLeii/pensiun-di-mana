@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Pensiun di Mana? (versi tanpa No Slop UI)</title>
+  <link rel="stylesheet" href="/src/slop.css" />
+</head>
+<body>
+  <div class="demo-banner">Contoh pembanding: layout gaya "AI generik" dengan data yang sama. <a href="/">Balik ke versi asli</a></div>
+  <section class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <small class="eyebrow">✨ RETIREMENT INTELLIGENCE PLATFORM</small>
+    <h1 class="grad">Temukan Kota Impian untuk Masa Pensiun Anda</h1>
+    <p class="lead">Perjalanan menuju kebebasan finansial dimulai dari sini. Jelajahi, bandingkan, dan rencanakan masa depan Anda dengan lebih percaya diri.</p>
+    <div class="hero-cta"><a href="#explore" class="pill pill-primary">Mulai Jelajahi →</a><a href="#calc" class="pill pill-ghost">Pelajari Lebih Lanjut</a></div>
+  </section>
+
+  <section class="kpis">
+    <div class="kpi"><small>CAKUPAN</small><strong id="k-cities">514</strong><span>Kabupaten/Kota</span></div>
+    <div class="kpi"><small>WILAYAH</small><strong id="k-prov">38</strong><span>Provinsi</span></div>
+    <div class="kpi"><small>AKURASI</small><strong>100%</strong><span>Data Terpercaya</span></div>
+    <div class="kpi"><small>STATUS</small><strong>Live</strong><span>Selalu Update</span></div>
+  </section>
+
+  <section class="explore" id="explore">
+    <small class="eyebrow">JELAJAHI</small>
+    <h2>Eksplorasi Destinasi Pensiun</h2>
+    <p class="lead small">Setiap kota punya cerita. Temukan yang paling cocok dengan gaya hidup Anda.</p>
+    <div class="search-row"><input id="q" type="search" placeholder="🔍 Cari destinasi impian Anda..." /></div>
+    <div class="grid" id="grid"></div>
+    <div class="center"><button id="more" class="pill pill-primary">Muat Lebih Banyak</button></div>
+  </section>
+
+  <section class="detail" id="detail"></section>
+
+  <section class="calc" id="calc">
+    <small class="eyebrow">KALKULATOR</small>
+    <h2>Kalkulator Kebebasan Finansial</h2>
+    <div class="calc-grid">
+      <label><span>Umur</span><input id="age" value="31" /></label>
+      <label><span>Tabungan (Rp)</span><input id="savings" value="100000000" /></label>
+      <label><span>Investasi Bulanan (Rp)</span><input id="monthly" value="5000000" /></label>
+      <label><span>Return (%)</span><input id="ret" value="8" /></label>
+    </div>
+    <button id="go" class="pill pill-primary">Hitung Sekarang ✨</button>
+    <div id="calc-out"></div>
+  </section>
+
+  <section class="compare" id="compare"></section>
+  <footer class="foot">Dibuat dengan ❤️ untuk masa depan yang lebih baik. Data: BPS.</footer>
+  <script type="module" src="/src/slop.js"></script>
+</body>
+</html>
