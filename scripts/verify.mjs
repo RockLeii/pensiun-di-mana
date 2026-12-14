@@ -30,7 +30,7 @@ async function overflow(page, strict) {
   }, strict);
 }
 
-for (const [path, strict] of [['/', true], ['/tanpa-noslop.html', false]]) {
+for (const [path, strict] of [['/', true], ['/#W-THA', true], ['/#region=eropa', true], ['/#region=amerika', true], ['/tanpa-noslop.html', false]]) {
   for (const w of widths) {
     const page = await browser.newPage({ viewport: { width: w, height: 900 } });
     await page.goto(base + path, { waitUntil: 'networkidle' });
@@ -63,8 +63,30 @@ for (const [path, strict] of [['/', true], ['/tanpa-noslop.html', false]]) {
   console.log('compare empty:', (await page.textContent('#compare .empty')).trim());
   await page.close();
 }
+{
+  const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+  await page.goto(base + '/#W-THA', { waitUntil: 'networkidle' });
+  const fire = (await page.textContent('.fig-main dd')).trim();
+  const title = (await page.textContent('#answer-title')).trim();
+  const mixed = await page.locator('#compare .note', { hasText: 'Campuran sumber' }).count();
+  const tab = await page.getAttribute('[data-region="asia"]', 'aria-selected');
+  console.log('intl:', title, fire, 'mixedNote=' + mixed, 'asiaTab=' + tab);
+  if (fire !== 'Rp2.165.478.000' || !mixed || tab !== 'true') { fail++; console.log('FAIL intl hand check'); } else console.log('PASS intl hand check');
+  await page.click('[data-region="eropa"]');
+  await page.fill('#q', 'qqq');
+  console.log('intl empty:', (await page.textContent('#list-empty')).trim().slice(0, 60));
+  await page.close();
+}
 
 if (shots) {
+  for (const [name, vp] of [['desktop-1280x800', { width: 1280, height: 800 }], ['mobile-390x844', { width: 390, height: 844 }]]) {
+    const page = await browser.newPage({ viewport: vp });
+    await page.goto(base + '/#W-THA', { waitUntil: 'networkidle' });
+    await page.screenshot({ path: shots + '/intl-' + name + '.png' });
+    await page.screenshot({ path: shots + '/intl-' + name + '-full.png', fullPage: true });
+    if (vp.width < 500) { await page.locator('#regions').scrollIntoViewIfNeeded(); await page.evaluate(() => document.getElementById('regions').scrollIntoView({ block: 'start' })); await page.screenshot({ path: shots + '/intl-' + name + '-list.png' }); }
+    await page.close();
+  }
   for (const [name, vp] of [['desktop-1280x800', { width: 1280, height: 800 }], ['mobile-390x844', { width: 390, height: 844 }]]) {
     for (const [tag, path] of [['noslop', '/'], ['tanpa-noslop', '/tanpa-noslop.html']]) {
       const page = await browser.newPage({ viewport: vp, deviceScaleFactor: 1 });

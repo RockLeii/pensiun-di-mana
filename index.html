@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pensiun di Mana? Dana pensiun di 514 kab/kota Indonesia</title>
-  <meta name="description" content="Hitung biaya hidup, angka FIRE, dan umur pensiun lo di 514 kabupaten/kota Indonesia pakai data pengeluaran BPS 2025." />
+  <title>Pensiun di Mana? Dana pensiun di Indonesia dan luar negeri</title>
+  <meta name="description" content="Hitung biaya hidup, angka FIRE, dan umur pensiun lo di 514 kabupaten/kota Indonesia (BPS 2025) dan 64 negara di Asia, Amerika, dan Eropa (World Bank)." />
   <meta name="theme-color" content="#f1f5f9" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 22V10h8a4 4 0 0 1 0 8h-8' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="/src/style.css" />
@@ -13,7 +13,7 @@
   <header class="topbar">
     <div class="wrap topbar-inner">
       <h1>Pensiun di Mana?</h1>
-      <p class="sub">Biaya hidup dan angka FIRE di <span id="city-count">514</span> kabupaten/kota, dari data pengeluaran BPS 2025.</p>
+      <p class="sub">Biaya hidup dan angka FIRE di <span id="city-count">514</span> kab/kota Indonesia (BPS 2025) dan <span id="country-count">64</span> negara (World Bank).</p>
     </div>
   </header>
 
@@ -67,18 +67,25 @@
     </div>
 
     <section class="panel col-right" aria-labelledby="list-title">
+      <div class="tabs" id="regions" role="tablist" aria-label="Wilayah">
+        <button type="button" role="tab" data-region="id" aria-selected="true">Indonesia</button>
+        <button type="button" role="tab" data-region="asia" aria-selected="false">Asia</button>
+        <button type="button" role="tab" data-region="amerika" aria-selected="false">Amerika</button>
+        <button type="button" role="tab" data-region="eropa" aria-selected="false">Eropa</button>
+      </div>
       <div class="list-head">
         <h2 id="list-title" class="h2">Semua kab/kota</h2>
         <p class="count" id="count"></p>
       </div>
-      <div class="filters">
+      <p class="region-note" id="region-note" hidden></p>
+      <div class="filters" id="filters">
         <label class="field field-search"><span class="label">Cari</span>
           <input id="q" type="search" placeholder="Nama kota, kabupaten, atau provinsi" autocomplete="off" /></label>
         <label class="field"><span class="label">Urutkan</span>
           <select id="sort"><option value="asc">Termurah dulu</option><option value="desc">Termahal dulu</option><option value="name">Nama A-Z</option></select></label>
-        <label class="field"><span class="label">Jenis</span>
+        <label class="field" id="f-kind"><span class="label">Jenis</span>
           <select id="kind"><option value="all">Kota + kabupaten</option><option value="kota">Kota saja</option><option value="kab">Kabupaten saja</option></select></label>
-        <label class="field"><span class="label">Provinsi</span>
+        <label class="field" id="f-prov"><span class="label">Provinsi</span>
           <select id="prov"><option value="">Semua provinsi</option></select></label>
       </div>
       <div class="table-wrap">
@@ -86,7 +93,7 @@
           <colgroup><col class="c-cmp" /><col class="c-name" /><col class="c-num" /><col class="c-num c-fire" /></colgroup>
           <thead><tr>
             <th scope="col"><span class="sr">Bandingkan</span></th>
-            <th scope="col">Kab/kota</th>
+            <th scope="col" id="th-name">Kab/kota</th>
             <th scope="col" class="num">Biaya/bulan</th>
             <th scope="col" class="num c-fire">Angka FIRE</th>
           </tr></thead>

@@ -190,3 +190,24 @@ thead th { font-size: 12px; font-weight: 600; color: var(--muted); background: v
   .cmp th[scope="row"] { width: 68px; }
   .cmp td.num { white-space: normal; }
 }
+
+/* Region tabs: underline indicator only */
+.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid var(--line); margin: -4px 0 16px; }
+.tabs button { all: unset; box-sizing: border-box; cursor: pointer; text-align: center; padding: 8px 4px 10px; font-size: 14px; font-weight: 550; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color 150ms ease, border-color 150ms ease; }
+.tabs button:hover { color: var(--text); }
+.tabs button[aria-selected="true"] { color: var(--primary); border-bottom-color: var(--primary); }
+.tabs button:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; border-radius: 4px; }
+@media (min-width: 560px) { .tabs { display: flex; gap: 20px; } .tabs button { padding-left: 2px; padding-right: 2px; } }
+.region-note { margin: 0 0 12px; padding: 10px 12px; font-size: 13px; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.field[hidden] { display: none; }
+.filters.filters-intl { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 560px) { .filters.filters-intl { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } .filters.filters-intl .field-search { grid-column: auto; } }
+.src { display: inline-block; font-size: 11px; font-weight: 650; line-height: 16px; padding: 0 5px; border-radius: 4px; border: 1px solid var(--line-strong); color: var(--muted); vertical-align: 1px; }
+.src-wb { color: var(--text); border-color: var(--line-strong); background: var(--surface); }
+.src-bps { color: var(--primary); border-color: #99f6e4; background: #f0fdfa; }
+.method { margin: 8px 0 0; font-size: 13px; color: #9a3412; background: var(--warn-bg); border: 1px solid #fed7aa; border-radius: 6px; padding: 8px 10px; }
+.cmp-meta { display: flex; justify-content: flex-end; align-items: center; gap: 4px; margin-top: 2px; }
+.cmp-meta .x { margin-top: 0; }
+.cities tr.is-ref td { background: var(--surface); }
+.cities tr.is-ref .link.name { font-style: italic; }
+.cities tr.is-selected.is-ref td { background: var(--primary-soft); }
